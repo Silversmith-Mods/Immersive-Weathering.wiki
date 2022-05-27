@@ -1,6 +1,8 @@
-> > > ## Welcome to the Immersive Weathering wiki!
+# Welcome to the Immersive Weathering wiki!
 
 ***
+
+![](https://cdn.discordapp.com/attachments/475442126314930176/979244486460858378/immersive_weathering_banner.png)
 
 Immersive Weathering features a number of new features & mechanics designed to add life and immersion to the world. Moss will grow in damp places, grass blocks will grow foliage over time, iron blocks can rust, leaf piles form under trees, etc etc.
 
