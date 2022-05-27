@@ -1,3 +1,4 @@
+## Bark
 
 ***
 
@@ -21,6 +22,8 @@ Mulch is a direct upgrade to farmland(adding a bit of progression to farming as 
 _Recipe_
 
 ***
+
+## Nulch
 
 Mulch also has a nether variant, Nulch, which has to be saturated with lava & grows nether wart. Modded nether plants are supported.
 
