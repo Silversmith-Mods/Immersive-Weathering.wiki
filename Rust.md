@@ -4,7 +4,7 @@
 
 IW adds two sets of new iron blocks which parallel copper blocks, Plate Iron & Cut Iron. Both of these blocks have the ability to rust over time, however unlike copper oxidization, rust depends on the level of moisture touching the block, not the amount of time its existed in the world.
 
-If you want to repair rusted blocks, however, you're gonna have a problem, as you can only scrape the rust off of stage one rusted iron blocks. Further rust levels are too damaged to salvage, paralleling real life rust. You can use steel wool (creative only) to scrape any level, though.
+If you want to repair rusted blocks, however, you're gonna have a problem, as you can only scrape the rust off of stage one rusted iron blocks. Further rust levels are too damaged to salvage, paralleling real life rust. However, you may smelt rusted blocks into single iron ingots to recoup some of what you spent on them. You can use steel wool (creative only) to scrape any level, though.
 
 ***
 
