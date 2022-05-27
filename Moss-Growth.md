@@ -2,7 +2,7 @@
 
 ***
 
-Over time, moss will grow on stone blocks when exposed to humidity. Blocks affected include:
+Over time, moss will grow on stone blocks when exposed to water. Blocks affected include:
 
 * Cobblestone --> Mossy Cobblestone
 * Stone Bricks --> Mossy Stone Bricks
@@ -10,9 +10,13 @@ Over time, moss will grow on stone blocks when exposed to humidity. Blocks affec
 * Bricks --> Mossy Bricks
 * Stair & slab variants included
 
+Moss will grow a couple blocks around water, but can also form when rain touches these blocks.
+
 ***
 
-![image](https://user-images.githubusercontent.com/81661263/170770545-35d55bb0-18e7-409c-bdc0-bc6211614a4a.png)
+![image](https://user-images.githubusercontent.com/81661263/170771005-054bc7e2-380c-4e0d-96fb-db5722f39dad.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170771652-37747173-b53d-41cd-af33-d20804e049ba.png)
 
 ***
 
