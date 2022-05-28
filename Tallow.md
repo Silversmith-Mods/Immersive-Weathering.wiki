@@ -1,7 +1,5 @@
 ## Obtaining Tallow
 
-***
-
 Tallow is an animal-sourced wax alternative which can be used in place of honeycombs, to help make it more accessible.
 
 Tallow naturally drops from hoglins, but using fire or fire aspect to kill pigs will make them drop it as well. Fire aspect & Looting both increase the number of tallow dropped.
