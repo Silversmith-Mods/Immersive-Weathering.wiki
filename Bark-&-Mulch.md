@@ -1,8 +1,6 @@
 ## Bark
 
-***
-
-In addition to the other qol changes, you can now unstrip logs by reapplying their bark, which is dropped when you strip a log. Bark can also be used to more easily craft the 6 sided log variants, and also works as a precise fuel (each bark piece smelts one item).
+In addition to the other qol changes, **you can now unstrip logs by reapplying their bark**, which is dropped when you strip a log. Bark can also be used to more easily craft the 6 sided log variants, and also works as a precise fuel (each bark piece smelts one item).
 
 Bark is also an ingredient in crafting Mulch.
 
