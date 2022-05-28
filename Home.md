@@ -1,4 +1,4 @@
-# Welcome to the (WIP) Immersive Weathering wiki!
+Welcome to the (WIP) Immersive Weathering wiki!
 
 ***
 
