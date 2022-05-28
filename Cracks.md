@@ -1,7 +1,5 @@
 ## Block Cracking
 
-***
-
 When brick blocks are exposed to intense heat from fire or lava, they will become their cracked variant. Cracks can then spread from here, forming interesting crack formations along walls. Cracks are coded specifically so there is never a solid wall of cracked blocks, they will be spaced out.
 
 ![image](https://user-images.githubusercontent.com/81661263/170774162-626994ce-48c5-4f89-bf4f-147c1cdfde5f.png)
