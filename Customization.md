@@ -28,9 +28,9 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 ```
 {
   "type": "target_self",
-  "fluid": "minecraft:lava",
+  "fluid": "minecraft:water",
   "generate": {
-    "Name": "minecraft:acacia_log",
+    "Name": "minecraft:deepslate",
     "Properties": {
       "axis": "y"
     }
@@ -48,6 +48,15 @@ The mod is highly configurable and includes many ways to customize it. Here is e
   }
 }
 ```
+* Below is a more detailed list of all the possible parameters
+* `type`: can be either `target_self`, used for behavior where the fluid itself will turn into something else or `target_other` where the fluid will instead make a neighboring block turn into something else
+* `fluid`: the fluid which will have this behavior
+* `generates`: what blockstate will be placed
+* `neighbors`: exclusive to the _target_self_ type. Contains a map of rule tests (block predicates) whose keys can be `sides`, `up` or `down`. In practice these will be checks that will be run on thei neighboring blocks and will determine if this behavior will generate or not
+* `target`: exclusive to the _target_other_ type. Contains a rule test that will determine which block this behavior targets
+* [o] `additional_checks`: contains a list of `position_tests` (see block growth section) which can add additional checks to this behavior
+* [o] `priority`: self explanatory, allows some behavior to run before others in case both conditions are met
+
 ## Block Growths
 
 
