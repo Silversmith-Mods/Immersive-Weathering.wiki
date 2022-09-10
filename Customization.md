@@ -54,7 +54,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * `generates`: what blockstate will be placed
 * `adjacent_blocks`: exclusive to the _target_self_ type. Contains a map of _rule tests_ (from vanilla, see its official wiki) whose keys can be `sides`, `up` or `down`. In practice these will be checks that will be run on thei neighboring blocks and will determine if this behavior will generate or not
 * `target`: exclusive to the _target_other_ type. Contains a rule test that will determine which block this behavior targets
-* [o] `additional_checks`: contains a list of `position_tests` (see block growth section) which can add additional checks to this behavior
+* [o] `additional_checks`: contains a list of _position tests_ (see block growth section) which can add additional checks to this behavior
 * [o] `priority`: self explanatory, allows some behavior to run before others in case both conditions are met
 
 ## Block Growths
