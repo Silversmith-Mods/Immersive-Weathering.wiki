@@ -16,8 +16,15 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * To view the base mod builtin datapack simply open the mod jar with WinRar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
 * The names of the sections below also match the name of the folder where their jsons will be held
 
+* Here we'll view each individually going in depth into what each entry of these json file is for and means. Jsons will often have optional values, these will be denoted with _[o]_
+* Note that not every single variation will be touched so you might still want to refer to the mods builtin datapack [here](https://github.com/AstralOrdana/Immersive-Weathering/tree/1.18.2-Multiloader/common/src/main/resources/data/immersive_weathering)
+
 
 ## Fluid Generators
+
+* These jsons are used to define custom fluid behaviors
+* In particular you will be able to create new cobble-generator-like behaviors for any arbitrary fluid or condition
+* As follow is an example of a basic fluid generator
 
 ## Block Growths
 
