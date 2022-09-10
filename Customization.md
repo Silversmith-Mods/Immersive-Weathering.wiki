@@ -17,7 +17,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * The names of the sections below also match the name of the folder where their jsons will be held
 
 
-## Block Growths
+## Fluid Generators
 
 ## Block Growths
 
