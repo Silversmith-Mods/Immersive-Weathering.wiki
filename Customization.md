@@ -8,3 +8,14 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * All configs are commented with a description that explain what they do so I wont need to explain those here
 
 # Datapack
+
+* Two macro systems which are part of the core of Immersive Weathering are fully Data-Driven and thus fully costomizable
+
+* If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
+* Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
+* To view the base mod builtin datapack simply open the mod jar with WinRar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
+
+## Block Growths
+
+
+
