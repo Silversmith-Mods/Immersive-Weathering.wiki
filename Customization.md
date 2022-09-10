@@ -59,6 +59,13 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 ## Block Growths
 
+* Located in `data/block_growths`
+* These jsons are used to define custom tick behaviors that blocks can run. These can for example happen from random tick, rain tick, lightning strike...
+
+
+
+* Be warned this section will go very in depth since it will try to cover as much of this system as possible.
+
 
 
 
