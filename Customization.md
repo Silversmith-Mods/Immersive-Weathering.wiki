@@ -9,7 +9,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 # Datapack
 
-* Two macro systems (_block growths_ and _fluid generators_) which are part of the core of Immersive Weathering are fully Data-Driven and thus fully costomizable
+* Two macro systems (_block growths_ and _fluid generators_) which are part of the core of Immersive Weathering are fully Data-Driven and thus entirely customizable
 
 * If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
 * Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
