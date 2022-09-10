@@ -25,7 +25,29 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * These jsons are used to define custom fluid behaviors
 * In particular you will be able to create new cobble-generator-like behaviors for any arbitrary fluid or condition
 * As follow is an example of a basic fluid generator
-
+```
+{
+  "type": "target_self",
+  "fluid": "minecraft:lava",
+  "generate": {
+    "Name": "minecraft:acacia_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  "neighbors": {
+    "sides": {
+      "block_state": {
+        "Name": "minecraft:cake",
+        "Properties": {
+          "bites": "0"
+        }
+      },
+      "predicate_type": "minecraft:blockstate_match"
+    }
+  }
+}
+```
 ## Block Growths
 
 
