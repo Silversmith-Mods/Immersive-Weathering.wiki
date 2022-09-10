@@ -61,7 +61,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 * Located in `data/block_growths`
 * These jsons are used to define custom tick behaviors that blocks can run. These can for example happen from random tick, rain tick, lightning strike...
-
+* In a nutshell block growths are certain behavior which mainly happen at random and which cause other block to get placed/ replaced from an original source block which has run this behavior
 
 
 * Be warned this section will go very in depth since it will try to cover as much of this system as possible.
