@@ -14,7 +14,6 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * If you aren't familiar datapacks are a powerful Vanilla tool are a way of exposing in-game internals through an easy to use interface that allows players to change many aspects of the game through simple text (.json) files. Datapacks are the server side equivalent of resource packs
 * Making simple datapacks is very easy and if you have never done it there are many tutorials online but in short it's just a matter of creating a folder and fill it up with text files in the right location.
 * To view the base mod builtin datapack simply open the mod jar with WinRar and navigate do that data folder. You could then directly copy that and create your own datapack starting from it. Remember however to only keep the files you edited there.
-* The names of the sections below also match the name of the folder where their jsons will be held
 
 * Here we'll view each individually going in depth into what each entry of these json file is for and means. Jsons will often have optional values, these will be denoted with _[o]_
 * Note that not every single variation will be touched so you might still want to refer to the mods builtin datapack [here](https://github.com/AstralOrdana/Immersive-Weathering/tree/1.18.2-Multiloader/common/src/main/resources/data/immersive_weathering)
@@ -22,6 +21,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 
 ## Fluid Generators
 
+* Located in `data/fluid_generators`
 * These jsons are used to define custom fluid behaviors
 * In particular you will be able to create new cobble-generator-like behaviors for any arbitrary fluid or condition
 * As follow is an example of a basic fluid generator
