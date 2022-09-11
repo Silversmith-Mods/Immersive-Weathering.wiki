@@ -27,23 +27,30 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * As follow is an example of a basic fluid generator
 ```
 {
-  "type": "target_self",
-  "fluid": "minecraft:water",
-  "generate": {
-    "Name": "minecraft:deepslate",
-    "Properties": {
-      "axis": "y"
-    }
-  },
-  "neighbors": {
-    "sides": {
+  "adjacent_blocks": {
+    "sides": [
+      {
+        "block_state": {
+          "Properties": {
+            "bites": "0"
+          },
+          "Name": "minecraft:cake"
+        },
+        "predicate_type": "minecraft:blockstate_match"
+      }
+    ],
+    "up": {
       "block_state": {
-        "Name": "minecraft:cake",
-        "Properties": {
-          "bites": "0"
-        }
+        "Name": "minecraft:glass"
       },
       "predicate_type": "minecraft:blockstate_match"
+    }
+  },
+  "fluid": "minecraft:lava",
+  "generate": {
+    "Name": "minecraft:acacia_log",
+    "Properties": {
+      "axis": "y"
     }
   }
 }
@@ -52,7 +59,7 @@ The mod is highly configurable and includes many ways to customize it. Here is e
 * `type`: can be either `target_self`, used for behavior where the fluid itself will turn into something else or `target_other` where the fluid will instead make a neighboring block turn into something else
 * `fluid`: the fluid which will have this behavior
 * `generates`: what blockstate will be placed
-* `adjacent_blocks`: exclusive to the _target_self_ type. Contains a map of _rule tests_ (from vanilla, see its official wiki) whose keys can be `sides`, `up` or `down`. In practice these will be checks that will be run on thei neighboring blocks and will determine if this behavior will generate or not
+* `adjacent_blocks`: exclusive to the _target_self_ type. Contains a map of _rule tests_ (from vanilla, see its official wiki) whose keys can be `sides`, `up`, `down` or `any`. In practice these will be checks that will be run on thei neighboring blocks and will determine if this behavior will generate or not. Note that sides and any are not a single object but a list of rule tests which will all have to be met
 * `target`: exclusive to the _target_other_ type. Contains a rule test that will determine which block this behavior targets
 * [o] `additional_checks`: contains a list of _position tests_ (see block growth section) which can add additional checks to this behavior
 * [o] `priority`: self explanatory, allows some behavior to run before others in case both conditions are met
