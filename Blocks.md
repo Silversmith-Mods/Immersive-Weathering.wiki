@@ -102,11 +102,20 @@ If you place a sandstone (or red sandstone) block in the rain with air below it,
 
 Immersive Weathering adds various types of surface soil blocks to different biomes during world generation, similar to how Podzol generates in the Old Growth Taiga and Bamboo Jungle biomes in vanilla Minecraft.
 
-These include:
-* Vertisol & Cracked Mud blocks in hot dry biomes
-* Fluvisol & Silt in swamplands & rivers, which form puddles when hydrated
-* Cryosol & dangerously cold Permafrost in frozen biomes (villagers will not take damage from Permafrost)
-* Humus blocks slowly form underneath tall piles of deciduous leaves and in dark forests
+### Vertisol & Cracked Mud 
+Which generate in hot, dry biomes
+
+### Fluvisol & Silt
+These generate in swamplands & rivers, which form puddles when hydrated which can be right-clicked with an empty bottle to collect [pond water](Items#Pond-Water)
+
+Hydrated silt and fluvisol occurring in a swamp biome during rain:
+![2022-10-13_23 08 32](https://user-images.githubusercontent.com/4029511/195753437-685be1c2-bb68-4532-9148-bd11fa7c6710.png)
+
+### Cryosol & Permafrost 
+These generate in frozen biomes (villagers will not take damage from Permafrost)
+
+### Humus
+Slowly form underneath tall piles of deciduous leaves and in dark forests
 
 
 ***
