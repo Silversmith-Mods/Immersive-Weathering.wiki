@@ -8,20 +8,23 @@ Ivy has a chance to generate on tree trunks in Forests and in wet biomes. What b
 ## Moss
 
 ## Mossy Stone & Bricks
-Stone and brick blocks, slabs, and walls now have mossy variations, [which can spread to nearby blocks](Features#Moss-Growth). (And stone and brick walls exist, that too.)
+
+Stone and brick blocks, slabs, and walls now have mossy variations, [which can spread to nearby blocks](Natural-Growth-Features#Moss-Growth).
 
 
 ***
 
 ## Leaf Piles
 
-Leaf Piles will slowly form under Leaves blocks and drop from decaying Leaves blocks at [configurable rates](Customization). They can be broken instantly by hand which will occasionally drop Sticks. Leaf Piles can also be collected in survival mode by using Shears or Silk Touch. 
+Leaves can be broken instantly by hand which will occasionally drop Sticks. Leaf Piles can also be collected in survival mode by using Shears or Silk Touch. 
 
 Leaf piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken.
 
 Podzol will slowly form underneath tall piles of spruce leaves and [humus](Blocks#Humus) under tall piles of deciduous leaves.
 
 Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block.
+
+See also [Natural Growth Features](Natural Growth Features#Leaf-Piles) for where to find Leaf Piles.
 
 
 ***
@@ -53,19 +56,10 @@ Nulch is the nether version of Mulch. It grows Nether Wart and can be filled wit
 
 ## Weeds
 
-Weeds are a new plant which grows when your farmland hasn't been tended to for long periods of time, taking the place of crops in the farm. It has 7 growth stages, but they are simple texture variations. Weeds when fully grown make pretty dandelion particles in the wind and can be harvested to obtain Dandelions. Villagers will not take damage from Weeds.
-
-Weeds only grow when you have a lot of fully grown plants that haven't been harvested in a while, so as long as you tend to your farm every now and then, you should be good. Not to mention you can use [Mulch](Blocks#Mulch) or Rich Soil from Farmer's Delight to protect against weeds. Making a greenhouse for your crops by placing glass or another block above will also prevent Weeds from growing.
-
-Which crops can be replaced with weeds over time is [configurable using datapacks](Datapack-System).
+Weeds are a new plant which can be found in the wild and will grow in [untended gardens](Natural-Growth-Features#Weeds). They have 7 growth stages. When fully grown, Weeds make pretty dandelion particles in the wind and can be harvested to obtain Dandelions. Villagers will not take damage from Weeds.
 
 ![image](https://user-images.githubusercontent.com/81661263/170794261-c27fc971-9e7c-4c0f-b25f-005fcd4b5c7f.png)
 _Weeds in the wild_
-
-![image](https://user-images.githubusercontent.com/81661263/170794511-f02bff64-154f-42d1-87ee-32c14787ea6b.png)
-
-![image](https://user-images.githubusercontent.com/81661263/170794757-47435b8f-a0b2-4a4d-8e53-f26bdce36cda.png)
-_An untended garden after quite a while_
 
 
 ***
@@ -79,31 +73,36 @@ Rooted Grass Blocks have a chance to form beneath Saplings within their appropri
 
 ## Soil Blocks
 
-Immersive Weathering adds various types of surface soil blocks to different biomes during world generation, similar to how Podzol generates in the Old Growth Taiga and Bamboo Jungle biomes in vanilla Minecraft.
-
 ### Humus
-Slowly form underneath tall piles of deciduous leaves and in dark forests
+Slowly form underneath tall deciduous [Leaf Piles](Blocks#Leaf-Piles) and [in dark forests](World-Generation#Humus)
 
-### Vertisol & Cracked Mud 
-Vertisol and Cracked Mud generate in hot, dry biomes
+
+### Vertisol & Cracked Mud
+Generate in [hot, dry biomes](World-Generation#Vertisol-&-Cracked-Mud).
+
 
 ### Fluvisol & Silt
-These generate in swamplands & rivers, which form puddles when hydrated which can be right-clicked with an empty bottle to collect [pond water](Items#Pond-Water)
+
+Form puddles when hydrated which can be right-clicked with an empty Glass Bottle to collect [Pond Water](Items#Pond-Water). Generate in [swamplands & rivers](World-Generation#Fluvisol-&-Silt).
 
 ![2022-10-13_23 08 32](https://user-images.githubusercontent.com/4029511/195753437-685be1c2-bb68-4532-9148-bd11fa7c6710.png)
-_Hydrated silt and fluvisol occurring in a swamp biome during rain_
+_Hydrated Silt and Fluvisol occurring in a Swamp biome during rain_
+
 
 ### Cryosol & Permafrost 
-Cryosol and Permafrost generate in frozen biomes (villagers will not take damage from Permafrost)
+
+Villagers will not take damage from the dangerously cold Permafrost. Generate in [frozen biomes](World-Generation#Cryosol-&-Permafrost).
 
 
 ***
 
 ## Icicles
 
-Icicles are sharp ice spikes that grow under surfaces that get snowed on, and act as basically icy dripstone. They do the same damage as dripstone, but they also react to vibrations & any kind of projectile will make them fall. Being hit by and falling on an icicle will give you frostbite, as if you fell into powder snow. Icicles also melt from light just like normal ice, so be careful near them.
+Icicles are sharp ice spikes that grow under surfaces that get snowed on, and act as basically icy Dripstone. They do the same damage as dripstone, but they also react to vibrations & any kind of projectile will make them fall. Being hit by and falling on an Icicle will give you Frostbite, as if you fell into Powder Snow. Icicles also melt from light just like normal ice, so be careful near them.
 
-Icicles generate naturally in frozen peaks & ice spike biomes, but also spawn under leaves in snowy biomes & in vast amounts in new icicle caves, which are extremely dangerous because of how reactive icicles are.
+To harvest Icicles you will need Silk Touch. You can then eat icicles for about 3 seconds of fire resistance. Tasty!
+
+For where to find Icicles, see [Natural Growth Features](Natural-Growth-Features#Icicles).
 
 ![image](https://user-images.githubusercontent.com/81661263/170806243-1b983e94-d6b9-437e-b68e-eb20d1e22f96.png)
 
@@ -115,14 +114,12 @@ Icicles generate naturally in frozen peaks & ice spike biomes, but also spawn un
 
 ![image](https://user-images.githubusercontent.com/81661263/170806890-62269643-a7ed-49f8-9d99-e15f1215a9ec.png)
 
-In addition to all of that, you can eat icicles for about 3 seconds of fire resistance. Tasty!
-
 
 *** 
 
 ## Frost
 
-In cold biomes, you may see frost building up at night on glass blocks or on the grass. It is purely a cosmetic effect, but is very pretty for building with & adds a much-needed extra touch to snowy builds.
+In cold biomes, you may see Frost building up at night on Glass Blocks or on the Grass. It is purely a cosmetic effect, but is very pretty for building with & adds a much-needed extra touch to snowy builds.
 
 ![image](https://user-images.githubusercontent.com/81661263/170807708-154dcf8a-b6fb-428b-9714-68fd1b6e5c97.png)
 
@@ -142,9 +139,9 @@ Frosty blocks revert to their unfrosted blocks when in light.
 
 ## Thin Ice
 
-In snowy biomes, you'll notice what seems to be ice spreading at night. But don't be fooled! This is thin ice, and will crack and break if you step on it, dumping you into [freezing water](Features#Freezing-Water).
+In snowy biomes, you'll notice what seems to be ice spreading at night. But don't be fooled! This is Thin Ice, and will crack and break if you step on it, dumping you into [Freezing water](Misc.-Features#Freezing-Water).
 
-If you wear frost walker or feather falling boots, however, this is prevented.
+If you wear Frost Walker or Feather Falling boots, however, this is prevented.
 
 ![image](https://user-images.githubusercontent.com/81661263/170807184-b4a55834-02e1-48e1-b8d5-519f12007256.png)
 
@@ -169,50 +166,28 @@ When any block burns, it has a chance to turn into an ash layer. Ash can be stac
 
 Soot forms in thin layers on vertical surfaces above campfires, but is purely aesthetic and will not drop items.
 
+
 ***
 
 ## Sand Piles
 
-Sand and Red Sand piles can be crafted from their respective blocks in a row of three. Sand piles will break and drop as items when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like snow.
+Sand and Red Sand Piles can be crafted from Sand and Red Sand blocks in a row of three. Sand Piles will break and drop as items when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like Snow.
 
-If you place a sandstone (or red sandstone) block in the rain with air below it, over time sand piles will fall from it.
+Over time a Sandstone (or Red Sandstone) block in the rain with air below it will drop Sand Piles.
 
 
 ***
 
 ## Vitrified Sand & Fulgurite
 
-Fulgurite and Vitrified Sand have a chance to generate nearby when lightning strikes sand. See also [lightning strike converstions](Features#Lightning-Strikes).
+Fulgurite and Vitrified Sand have a chance to generate nearby when lightning strikes Sand. See also [lightning strike converstions](Natural-Growth_Features#Lightning-Strikes).
 
 
 ***
 
-## Rustable Iron Blocks
+## Plate & Cut Iron
 
-IW adds two sets of new iron blocks which parallel copper blocks, Plate Iron & Cut Iron. Both of these blocks have the ability to rust over time, however unlike copper oxidization, rust depends on the level of moisture touching the block, not the amount of time its existed in the world.
-
-If you want to repair rusted blocks, however, you're gonna have a problem, as you can only scrape the rust off of stage one rusted iron blocks. Further rust levels are too damaged to salvage, paralleling real life rust. However, you may smelt rusted blocks into single iron ingots to recoup some of what you spent on them. You can use [steel wool](Items#Steel-Wool) (creative only) to scrape any level, though.
-
-
-![image](https://user-images.githubusercontent.com/81661263/170778668-b965b97f-e770-40e5-ab07-5744afaa48ea.png)
-
-![image](https://user-images.githubusercontent.com/81661263/170778323-b8dde378-2a9c-48c0-8135-07d9ac770250.png)
-_Plate iron structure fully weathered after rain & a large amount of time_
-
-
-Full list of rustable blocks:
-* Iron Door
-* Iron Trapdoor
-* Plate Iron
-* Cut Iron
-* Iron Bars
-(and their Waxed variants)
-
-Vanilla Iron Blocks will not rust, as they are storage blocks, but Iron Doors, Iron Bars, & Iron Trapdoors will. Every rustable block can be waxed with Honeycomb or [Tallow](Items#Tallow), preventing it from rusting further & freezing it in the state of rust it is in.
-
-Rusty doors & trapdoors have a special functionality, their level of rust affects the time they take to close. Exposed doors & trapdoors have a slight delay, weathered ones have a longer one, & fully rusted ones are toggle only, and do not close when unpowered.
-
-![image](https://user-images.githubusercontent.com/81661263/170780141-c05bc9f1-119b-4911-8a18-58b0c3e7a543.png)
+Immersive Weathering adds two sets of iron blocks, Plate Iron & Cut Iron, stair and slab versions of each, and their waxed variants. Instead of oxidizing, these blocks [rust](Natural-Growth-Features#Rust), which has its own unique mechanics.
 
 
 ***
@@ -226,7 +201,7 @@ Immersive weathering adds Stone, Prismarine, and Dark Prismarine walls.
 
 ## Cracked Bricks
 
-Immersive Weathering adds a cracked version of bricks, stone bricks, deepslate bricks, blackstone bricks, nether bricks, end stone bricks, prismarine bricks, and deepslate tiles. This includes the stair, slab, and walls for each type. [Cracks can also form and spread over time](Features#Block-Cracking).
+Immersive Weathering adds a cracked version of Bricks, Stone Bricks, Deepslate Bricks, Blackstone Bricks, Nether Bricks, End Stone Bricks, Prismarine bricks, and Deepslate tiles. This includes the stair, slab, and walls for each type. [Cracks can also form and spread over time](Features#Block-Cracking).
 
 
 ## Chiseled Prismarine Bricks
