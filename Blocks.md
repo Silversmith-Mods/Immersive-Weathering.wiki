@@ -139,9 +139,7 @@ Frosty blocks revert to their unfrosted blocks when in light.
 
 ## Thin Ice
 
-In snowy biomes, you'll notice what seems to be ice spreading at night. But don't be fooled! This is Thin Ice, and will crack and break if you step on it, dumping you into [Freezing water](Misc.-Features#Freezing-Water).
-
-If you wear Frost Walker or Feather Falling boots, however, this is prevented.
+Thin Ice will crack and break if you step on it, dumping you into [Freezing Water](Misc.-Features#Freezing-Water). If you wear Frost Walker or Feather Falling boots, however, this is prevented.
 
 ![image](https://user-images.githubusercontent.com/81661263/170807184-b4a55834-02e1-48e1-b8d5-519f12007256.png)
 
