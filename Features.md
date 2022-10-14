@@ -32,7 +32,7 @@ Fossils form in desert biomes, in addition to the Nether.
 
 ## Freezing Water
 
-Water in snowy biomes is now freezing! Dont fall in or else you'll get the frostbite effect, as if you fell into powder snow. This is configurable, & goes well with [Thin Ice](Blocks#Thin-Ice).
+Water in snowy biomes is now freezing! Don't fall in or else you'll get the frostbite effect as if you fell into powder snow. This is configurable and goes well with [Thin Ice](Blocks#Thin-Ice).
 
 Frost walker & conduits counteract freezing water.
 
@@ -43,14 +43,41 @@ Frost walker & conduits counteract freezing water.
 
 ## Frost
 
-Frost can form on grass, ferns, glass panes, glass blocks, and other surfaces in cold biomes both during world generation and afterwards. Frost can be collected from surfaces using silk touch and melted from glass using a heat source placed nearby, such as a lantern or torch.
+In cold biomes, you may see frost building up at night on glass blocks or on the grass. It is purely a cosmetic effect, but is very pretty for building with & adds a much needed extra touch to snowy builds.
+
+![image](https://user-images.githubusercontent.com/81661263/170807708-154dcf8a-b6fb-428b-9714-68fd1b6e5c97.png)
+
+The frost blockset consists of:
+* Frost Covering
+* Frosty Grass
+* Frosty Fern
+* Frosty Glass
+* Frosty Glass Pane
+
+Frosty blocks revert to their unfrosted blocks when in light.
+
+![image](https://user-images.githubusercontent.com/81661263/170807596-6bda4483-8c63-457b-97d8-1f77ebb53ad5.png)
 
 
 ***
 
-## Icicles 
+## Icicles
 
-Icicles form underneath leaf blocks and other hanging surfaces in cold biomes. They can be eaten to gain a short burst of Fire Resistance II and used to craft an [Ice Sickle](Items#IceSickle). Vibrations can also cause icicles to fall, and they cause damage similar to falling dripstone.
+Icicles are sharp ice spikes that grow under surfaces that get snowed on, and act as basically icy dripstone. They do the same damage as dripstone, but they also react to vibrations & any kind of projectile will make them fall. Being hit by and falling on an icicle will give you frostbite, as if you fell into powder snow. Icicles also melt from light just like normal ice, so be careful near them.
+
+Icicles generate naturally in frozen peaks & ice spike biomes, but also spawn under leaves in snowy biomes & in vast amounts in new icicle caves, which are extremely dangerous because of how reactive icicles are.
+
+![image](https://user-images.githubusercontent.com/81661263/170806243-1b983e94-d6b9-437e-b68e-eb20d1e22f96.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170806575-3d4aa70d-1dd8-4e4c-b5d3-8d16732ff21a.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170806704-db6e587c-6c1f-4804-b775-8469b7caf609.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170806807-2d16dcb9-cff7-4d27-8648-2c7a94620cd0.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170806890-62269643-a7ed-49f8-9d99-e15f1215a9ec.png)
+
+In addition to all of that, you can eat icicles for about 3 seconds of fire resistance. Tasty!
 
 
 ***
