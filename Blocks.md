@@ -24,7 +24,7 @@ Podzol will slowly form underneath tall piles of spruce leaves and [humus](Block
 
 Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block.
 
-See also [Natural Growth Features](Natural Growth Features#Leaf-Piles) for where to find Leaf Piles.
+See also [where to find Leaf Piles](Natural-Growth-Features#Leaf-Piles).
 
 
 ***
