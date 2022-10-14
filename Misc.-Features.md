@@ -4,6 +4,10 @@
 * Leggings protect you from Sweet Berry bushes and damage from Coniferous [Leaf Piles](Blocks#Leaf-Piles) (for example, Spruce Leaf Piles)
 * Depth Strider lets you ignore the slowing effect of [Leaf Piles](Blocks#Leaf-Piles)
 * Feather Falling will prevent trampling Farmland when you land on it
+* Frost Walker & Conduits counteract freezing water.
+  * Water in snowy biomes is now freezing! Don't fall in or else you'll get the frostbite effect as if you fell into powder snow. This is configurable and goes well with [Thin Ice](Blocks#Thin-Ice).
+ 
+![image](https://user-images.githubusercontent.com/81661263/170807778-2a1b03e8-c149-4cc2-9ca2-a5ecc1c5e8a0.png)
 
 ## Particle Effects
 * Ice blocks make drip particles
