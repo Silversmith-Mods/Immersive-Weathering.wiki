@@ -2,7 +2,7 @@
 
 ## Assorted Bricks
 
-Immersive Weathering adds stone, prismarine, end stone, blackstone, and deepslate bricks (as well as deepslate tiles) which can be used to repair [cracked blocks](Features#Block-Cracking). They can also be used to craft the blocks they're made of. Using a pickaxe, you can manually crack any brick block, which will drop a brick item of the respective type.
+Immersive Weathering adds Stone, Prismarine, End Stone, Blackstone, and Deepslate Brick items and Deepslate Tile items which can be used to repair [cracked blocks](Features#Block-Cracking). They can also be used to craft the blocks they're made of. Using a pickaxe, you can manually crack any brick block, which will drop a brick item of the respective type.
 
 If [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) is installed, you can also throw these bricks like normal ones.
 
@@ -11,14 +11,14 @@ If [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementarie
 
 ## Azalea Flowers
 
-Azalea Flowers can be obtained by breaking [Flowering Azalea Leaf Piles](Blocks#Leaf-Piles) by hand in survival mode. Azalea flowers can be crafted into [Flower Crowns](Items#Flower-Crowns) and also be eaten.
+Azalea Flowers can be obtained by breaking [Flowering Azalea Leaf Piles](Blocks#Leaf-Piles) by hand in survival mode. Azalea Flowers can be eaten and crafted into [Flower Crowns](Items#Flower-Crowns).
 
 
 ***
 
 ## Bark
 
-A bark item corresponding to the respective wood type will now be dropped whenever you strip a log. Additionally, **you can now un-strip logs by reapplying their bark**. Bark can also be used to craft Wood blocks (the blocks with the bark texture on all sides). Bark can be used to smelt one item each or in a composter.
+A bark item corresponding to the respective wood type will now be dropped whenever you strip a log with an axe. Additionally, **you can now un-strip logs by reapplying their bark**. Bark can also be used to craft Wood blocks (the blocks with the bark texture on all sides). Bark can be used to smelt one item each or in a Composter.
 
 Bark is also an ingredient in crafting [Mulch](Blocks#Mulch).
 
@@ -31,14 +31,14 @@ Bark is also an ingredient in crafting [Mulch](Blocks#Mulch).
 
 ## Flower Crowns
 
-Flower crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are available in several pride variations in addition to custom crowns made for [supporters]() of the mod via Anvil renaming. Flower crowns can be equipped in the Head armor slot. Wearing a flower crown will scatter particles of the same color behind you.
+Flower Crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are available in several pride variations in addition to custom crowns made for supporters of the mod via Anvil renaming. Flower Crowns can be equipped in the Head armor slot. Wearing a Flower Crown will scatter particles of the same color(s) behind you.
 
 
 ***
 
 ## Ice-Sickle
 
-By crafting an icicle & a stick together, you can create what is essentially an icicle on a stick; the ice-sickle. This weapon does high damage, but has 3 durability, as its literally just an icicle you're swinging around. It can also be eaten to gain Fire Resistance II for a few seconds, much like an [icicle](Features#Icicles).
+By crafting an [Icicle](Features#Icicles) & a Stick together, you can create what is essentially an icicle on a stick; the Ice-Sickle. This weapon does high damage, but has 3 durability, as it's literally just an icicle you're swinging around. It can also be eaten to gain Fire Resistance II for a few seconds, much like an [Icicle](Features#Icicles).
 
 ![image](https://user-images.githubusercontent.com/81661263/170807058-c20fa6d6-717f-43e9-b400-c63fdbedd8e9.png)
 
@@ -47,11 +47,11 @@ By crafting an icicle & a stick together, you can create what is essentially an 
 
 ## Moss Clumps
 
-You can apply moss by using the Moss Clump on a block.  Moss clumps can be crafted into moss blocks in a 2x2 grid.
+You can apply moss by using the Moss Clump on a block.  Moss clumps can be crafted into Moss Blocks in a 2x2 grid.
 
-Moss clumps are also edible! They're quick to eat but only give one hunger point. Moss clumps can be crafted into golden moss clumps, which give regeneration II for 8 seconds.
+Moss Clumps are also edible! They're quick to eat but only give one hunger point. Moss Clumps can be crafted into Golden Moss Clumps, which give regeneration II for 8 seconds.
 
-Enchanted golden moss clumps (found in shipwreck and buried treasure loot) can apply moss to an infinite number of blocks, as well as being edible. Enchanted golden moss clumps give regeneration II for 14 seconds as well as water breathing III, and absorption III for 80 seconds when eaten.
+Enchanted Golden Moss Clumps (found in shipwreck and buried treasure loot) can apply moss to an infinite number of blocks, as well as being edible. Enchanted Golden Moss Clumps give Regeneration II for 14 seconds as well as water breathing III, and absorption III for 80 seconds when eaten.
 
 ![image](https://user-images.githubusercontent.com/81661263/170773195-c6179c65-e301-477c-9809-5e281db4b0b0.png)
 
@@ -60,7 +60,7 @@ Enchanted golden moss clumps (found in shipwreck and buried treasure loot) can a
 
 ## Pond Water
 
-Pond water can be obtained by using an empty bottle on water in a swamp biome.
+Pond Water can be obtained by using an empty Glass Bottle on hydrated [Fluvisol or Silt](Blocks#Fluvisol-&-Silt).
 
 Drinking it is a terrible idea, why do you ask?
 
@@ -69,16 +69,16 @@ Drinking it is a terrible idea, why do you ask?
 
 ## Steel Wool
 
-Steel wool can be used to remove rust from rusted blocks, much like an axe, and will even remove the rust from blocks that have become weathered or fully rusted. However, there is no included crafting recipe for this item, so it can only be obtained in creative mode.
+Steel Wool can be used to remove rust from rusted blocks, much like an axe, and will even remove the rust from blocks that have become Weathered or fully Rusted. However, there is no included crafting recipe for this item, so it can only be obtained in creative mode.
 
 
 ***
 
 ## Tallow
 
-Tallow is an animal-sourced wax alternative that can be used in place of honeycombs to preserve the state of both vanilla copper and [rustable blocks](Features#Rustable-Blocks) from Immersive Weathering.
+Tallow is an animal-sourced Honeycomb alternative that can be used to preserve the state of both vanilla copper and [rustable blocks](Features#Rustable-Blocks) from Immersive Weathering.
 
-Tallow naturally drops from hoglins, but using fire or fire aspect to kill pigs will make them drop it as well. Fire Aspect & Looting both increase the number of tallow dropped.
+Tallow naturally drops from Hoglins, but using fire or Fire Aspect to kill pigs will make them drop it as well. Fire Aspect & Looting both increase the number of Tallow that are dropped.
 
 ![image](https://user-images.githubusercontent.com/81661263/170782465-7855a260-7605-47b6-a71b-369cf9b9fa11.png)
 
