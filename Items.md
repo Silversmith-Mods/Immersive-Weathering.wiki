@@ -36,9 +36,11 @@ Flower crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are 
 
 ***
 
-## Ice Sickle
+## Ice-Sickle
 
-An ice sickle is a weapon added by Immersive Weathering that is crafted using an [icicle](Features#Icicles) and a stick and which does 7 damage (3.5 hearts). It can also be eaten to gain Fire Resistance II for a few seconds, much like an [icicle](Features#Icicles).
+By crafting an icicle & a stick together, you can create what is essentially an icicle on a stick; the ice-sickle. This weapon does high damage, but has 3 durability, as its literally just an icicle you're swinging around. It can also be eaten to gain Fire Resistance II for a few seconds, much like an [icicle](Features#Icicles).
+
+![image](https://user-images.githubusercontent.com/81661263/170807058-c20fa6d6-717f-43e9-b400-c63fdbedd8e9.png)
 
 
 ***
