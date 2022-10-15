@@ -9,9 +9,11 @@
  
 ![image](https://user-images.githubusercontent.com/81661263/170807778-2a1b03e8-c149-4cc2-9ca2-a5ecc1c5e8a0.png)
 
+
 ## Particle Effects
 * Ice blocks make drip particles
 * Leaves blocks will have falling leaf particles
+
 
 ## Grass, Dirt & Farming
 * Grass turns into paths from being walked on. **Note: this is disabled by default.**
@@ -21,3 +23,7 @@
 * Grass and Mycelium grow over each other
 * Hanging Roots are plantable on horizontal surfaces
 * Nether Wart can be planted on Wart Blocks (and a new block tag has been added for what other blocks Nether Wart can now be planted on)
+* Grass and Tall Grass can be placed on [cracked blocks](Natural-Growth-Features#Block-Cracking)
+
+![image](https://user-images.githubusercontent.com/4029511/195959941-cda12167-1a84-484d-aa71-36e87f7d76b2.png)
+
