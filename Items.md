@@ -4,6 +4,8 @@ Immersive Weathering adds Stone, Prismarine, End Stone, Blackstone, and Deepslat
 
 If [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) is installed, you can also throw these bricks like normal ones.
 
+![image](https://user-images.githubusercontent.com/81661263/170774162-626994ce-48c5-4f89-bf4f-147c1cdfde5f.png)
+
 
 ***
 
