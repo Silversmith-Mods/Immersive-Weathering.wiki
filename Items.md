@@ -1,6 +1,6 @@
 ## Bricks Types
 
-Immersive Weathering adds Stone, Prismarine, End Stone, Blackstone, and Deepslate Brick items and Deepslate Tile items which can be used to repair [cracked blocks](Features#Block-Cracking). They can also be used to craft the blocks they're made of. Using a pickaxe, you can manually crack any brick block, which will drop a brick item of the respective type.
+Immersive Weathering adds Stone, Prismarine, End Stone, Blackstone, and Deepslate Brick items and Deepslate Tile items which can be used to repair [cracked blocks](Natural-Growth-Features#Block-Cracking). They can also be used to craft the blocks they're made of. Using a pickaxe, you can manually crack any brick block, which will drop a brick item of the respective type.
 
 If [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) is installed, you can also throw these bricks like normal ones.
 
