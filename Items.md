@@ -37,12 +37,22 @@ Bark is also an ingredient in crafting [Mulch](Blocks#Mulch).
 
 ## Azalea Flowers
 
-Azalea Flowers can be obtained by breaking [Flowering Azalea Leaf Piles](Blocks#Leaf-Piles) by hand in survival mode. Azalea Flowers can be eaten and crafted into [Flower Crowns](Items#Flower-Crowns).
+Azalea Flowers can be obtained by breaking [Flowering Azalea Leaf Piles](Blocks#Leaf-Piles) by hand in survival mode. Azalea Flowers can be eaten and crafted into [Flower Crowns](Items#Flower-Crowns). Piles can also be made from Azalea Flowers by crafting three in a row.
+
+![image](https://user-images.githubusercontent.com/4029511/196013496-4c316ce0-c8de-4202-9a44-ec8c823ed674.png)
+
+![image](https://user-images.githubusercontent.com/4029511/196013579-d6096dc8-dd20-4720-8951-3d2e7071a1b8.png)
+_Piles of Azalea Flowers, Piles of Flowering Azalea Leaves, a Flowering Azalea Tree and several Flowering Azalea shrubs in a Lush Cave biome_
 
 
 ## Flower Crowns
 
-Flower Crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are available in several pride variations in addition to custom crowns made for supporters of the mod via Anvil renaming. Flower Crowns can be equipped in the Head armor slot. Wearing a Flower Crown will scatter particles of the same color(s) behind you.
+Flower Crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are available in several pride variations (in addition to custom crowns made for supporters of the mod) via Anvil renaming. Flower Crowns can be equipped in the Head armor slot. Wearing a Flower Crown will scatter particles of the same color(s) behind you and attract nearby bees.
+
+![image](https://user-images.githubusercontent.com/4029511/196013363-ae62d2a3-2f0a-4cb2-a0df-3150adf26df8.png)
+
+![image](https://user-images.githubusercontent.com/4029511/196013212-d985ea76-511c-4720-bbc9-884ccaa49888.png)
+_Various pride flower crowns available in-game, including Rainbow, Gay, Lesbian, Bisexual, Asexual, Aromantic, Non-Binary, and Transgender (flower crowns for Genderfluid, Genderqueer, Intersex and Pansexual pride should be available soon)_
 
 
 ***
@@ -51,7 +61,7 @@ Flower Crowns are crafted from 5 [Azalea Flowers](Items#Azalea-Flowers) and are 
 
 By crafting an [Icicle](Features#Icicles) & a Stick together, you can create what is essentially an icicle on a stick; the Ice-Sickle. This weapon does high damage, but has 3 durability, as it's literally just an icicle you're swinging around. It can also be eaten to gain Fire Resistance II for a few seconds, much like an [Icicle](Features#Icicles).
 
-![image](https://user-images.githubusercontent.com/81661263/170807058-c20fa6d6-717f-43e9-b400-c63fdbedd8e9.png)
+![image](https://user-images.githubusercontent.com/4029511/196013398-899835ed-d40e-4d90-84be-df040511fb45.png)
 
 
 ***
@@ -61,6 +71,8 @@ By crafting an [Icicle](Features#Icicles) & a Stick together, you can create wha
 Pond Water can be obtained by using an empty Glass Bottle on hydrated [Fluvisol or Silt](Blocks#Fluvisol-&-Silt).
 
 Drinking it is a terrible idea, why do you ask?
+
+![2022-10-15_21 30 39](https://user-images.githubusercontent.com/4029511/196013670-942a02dd-2b5d-4ce6-befa-ef96eae5ebc4.png)
 
 
 ***
@@ -80,4 +92,7 @@ Tallow naturally drops from Hoglins, but using fire or Fire Aspect to kill pigs 
 
 ## Steel Wool
 
-Steel Wool can be used to remove rust from rusted blocks, much like an axe, and will even remove the rust from blocks that have become Weathered or fully Rusted. However, there is no included crafting recipe for this item, so it can only be obtained in creative mode.
+Steel Wool can be used to remove a layer of rust from rusted blocks, much like an axe, except that it will even remove the rust from blocks that have become Weathered or fully Rusted. However, there is no included crafting recipe for this item, so it can only be obtained in creative mode.
+
+![2022-10-15_21 46 20](https://user-images.githubusercontent.com/4029511/196013997-7f892152-3a47-47fc-aa01-3cbe7e68983f.png)
+_Various [rustable](Natural-Growth-Features#Rust) blocks added by Immersive Weathering, including [Plate & Cut Iron](Blocks#Plate-&-Cut-Iron) and showing the particle effect from using Steel Wool to remove a layer of rust_
