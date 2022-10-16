@@ -2,9 +2,15 @@
 
 ## Block Cracking
 
-When brick blocks are exposed to intense heat from Fire or Lava, they will become their cracked variant. Cracks can then spread from here, forming interesting crack formations along walls. Cracks are coded specifically so there is never a solid wall of cracked blocks: they will be spaced out. [Brick](Items#Assorted-Bricks) items can be used to repair cracked blocks. Using a pickaxe, you can manually crack any brick block, dropping a [brick item](Items#Assorted-Bricks) of the respective type.
+When brick blocks are exposed to intense heat from Fire or Lava, they will become their cracked variant. Cracks can spread from cracked blocks outwards, forming interesting crack formations along walls. Cracks are coded specifically so there is never a solid wall of [cracked blocks](Blocks#Cracked-Bricks): they will be spaced out. Many aspects of block cracking can be changed in the common config file, including how uniform cracks can be and whether they require air exposure to crack.
+
+Using a pickaxe, you can manually crack any brick block, dropping a [brick item](Items#Assorted-Bricks) of the respective type. [Brick](Items#Assorted-Bricks) items can be used to repair cracked blocks; cracked blocks repaired this way will not naturally crack in the future.
 
 ![image](https://user-images.githubusercontent.com/81661263/170774162-626994ce-48c5-4f89-bf4f-147c1cdfde5f.png)
+_[Cracked blocks](Blocks#Cracked-Bricks) and their respective [brick items](Items#Assorted-Bricks)_
+
+![image](https://user-images.githubusercontent.com/4029511/196040372-5c1590ff-bb1a-4756-8a08-030697056a6c.png)
+_A row of cracked bricks were added for the first three rows, the middle ones repaired with [brick items](Items#Assorted-Bricks) and left running for 10 hours: you can see cracks spreading upwards and across in a varied pattern but the repaired blocks have remained repaired_
 
 
 ***
@@ -107,12 +113,20 @@ Saplings placed in hot biomes or in the Nether have a small chance to die, turni
 
 ## Icicles
 
-Icicles generate naturally in frozen peaks & ice spike biomes, but also spawn under leaves in snowy biomes & in vast amounts in new icicle caves, which are extremely dangerous because of how reactive icicles are.
+[Icicles](Blocks#Icicles) [generate naturally in frozen peaks & ice spike biomes](World-Generation#Icicles) and also spawn under leaves in snowy biomes & in vast amounts in [Frosty Caves](World-Generation#Frosty-Caves), which are extremely dangerous because of how reactive icicles are.
+
+![image](https://user-images.githubusercontent.com/81661263/170806243-1b983e94-d6b9-437e-b68e-eb20d1e22f96.png)
+_A cottage with Icicles that have formed under the eaves_
+
+![image](https://user-images.githubusercontent.com/81661263/170806890-62269643-a7ed-49f8-9d99-e15f1215a9ec.png)
+_Frozen Spruce trees with [Icicles](Blocks#Icicles) formed under the Leaves_
 
 
 ## Frost
 
-(WIP: For now, see [Frost Blocks](Blocks#Frost))
+In cold biomes, you may see [Frost](Blocks#Frost) building up at night on Glass Blocks or on the Grass.
+
+![image](https://user-images.githubusercontent.com/81661263/170807708-154dcf8a-b6fb-428b-9714-68fd1b6e5c97.png)
 
 
 ## Thin Ice 
@@ -139,17 +153,35 @@ Over time a Sandstone (or Red Sandstone) block in the rain with air below it wil
 Lightning can be used to convert some blocks into others:
 * Obsidian ---> Crying Obsidian
 * Stone ---> Magma Block
-* Magma Block ---> Lava 
+* Magma Block ---> Lava
+
+![image](https://user-images.githubusercontent.com/4029511/196043304-f91f9b7f-1dd7-45f9-9053-636c25e021dc.png)
+_Converted Crying Obsidian, Magma Block, and Lava remaining after summoned Lightning strikes_
+
+See also [Custom Generators](Custom-Generators) for other ways Immersive Weathering adds to generate specific block types.
 
 
 ## Vitrified Sand & Fulgurite
 
-[Fulgurite and Vitrified Sand](Blocks#Vitrified-Sand-&-Fulgurite) have a chance to generate nearby when lightning strikes Sand. Vitrified Sand can also generate when Sand is near Lava.
+[Fulgurite and Vitrified Sand](Blocks#Vitrified-Sand-&-Fulgurite) have a chance to generate nearby when Lightning strikes Sand. Vitrified Sand can also generate when Sand is near Lava.
+
+![image](https://user-images.githubusercontent.com/4029511/196042373-dd65c8a0-57b7-4eed-874a-5d938244670e.png)
+_[Fulgurite formations and Vitrified Sand](Blocks#Vitrified-Sand-&-Fulgurite) and Fire remaining after a lightning strike in a Desert biome_
+
+![image](https://user-images.githubusercontent.com/4029511/196042655-656390f7-3801-44e4-8d65-39a662d7bc63.png)
+_Flowing Lava in a desert Biome showing surrounding formations of [Vitrified Sand](Blocks#Vitrified-Sand-&-Fulgurite), with some [Vertisol](World-Generation#Vertisol-&-Cracked-Mud) in the background_
 
 
-## Soot
+## Ash & Soot
 
-(WIP: For now, see [Soot](Blocks#Soot))
+### Ash
+
+When any block burns, it has a chance to turn into an [Ash Layer](Blocks#Ash).
+
+
+### Soot
+
+[Soot](Blocks#Soot) forms in thin layers on vertical surfaces above campfires.
 
 
 ## Magma Blocks
