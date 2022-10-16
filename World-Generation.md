@@ -1,10 +1,32 @@
-_(WIP; needs screenshots and descriptions for Caves)_
+_(WIP; needs screenshots and descriptions for Badlands and Rooted Caves)_
 
 ## Caves
+
 ### Underground Deserts
+#### Fossils
+Fossils form under desert biomes, in addition to the Nether
+
+![2022-10-15_20 02 06](https://user-images.githubusercontent.com/4029511/196011863-a4537306-38ce-42ff-8d72-e132811f3c58.png)
+_Two fossil formations and some [Cracked Mud](#Vertisol-&-Cracked-Mud) in a cave underneath the Desert (as seen with the Night Vision effect)_
+
+
 ### Frosty Caves
+These caves form in Frozen Peaks & Ice Spike biomes and are encrusted with large [Icicles](Blocks#Icicles).
+
+![image](https://user-images.githubusercontent.com/81661263/170806575-3d4aa70d-1dd8-4e4c-b5d3-8d16732ff21a.png)
+
+![image](https://user-images.githubusercontent.com/81661263/170806807-2d16dcb9-cff7-4d27-8648-2c7a94620cd0.png)
+
+
 ### Lush Caves Moss
+
+![image](https://user-images.githubusercontent.com/4029511/196043925-babe2991-19cf-4176-a709-1aa68084c109.png)
+
+![image](https://user-images.githubusercontent.com/4029511/196043934-e71c22fd-0f77-42a1-8299-c88bdf1df68a.png)
+
+
 ### Badlands Caves
+
 ### Rooted Caves
 
 
@@ -47,12 +69,3 @@ _The edge of a Taiga biome with Permafrost, Cryosol, Snow, and snow-capped Grass
 
 ![image](https://user-images.githubusercontent.com/4029511/196010055-7904c629-db9f-4224-b306-9fa8057cc986.png)
 _Giant spruce trees with Ivy growing up the trunks_
-
-
-***
-
-## Fossils
-Fossils form in desert biomes, in addition to the Nether
-
-![2022-10-15_20 02 06](https://user-images.githubusercontent.com/4029511/196011863-a4537306-38ce-42ff-8d72-e132811f3c58.png)
-_Two fossil formations and some [Cracked Mud](#Vertisol-&-Cracked-Mud) in a cave underneath the Desert (as seen with the Night Vision effect)_
