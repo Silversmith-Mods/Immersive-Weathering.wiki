@@ -22,14 +22,14 @@ _A Granite generator, showing a modified Cobblestone generator with adjacent Smo
 Water contacting flowing Lava adjacent to Blue Ice and Ash layers or Ash Blocks; note that because Ash falls, it needs to be supported by a block underneath
 
 ![image](https://user-images.githubusercontent.com/4029511/196045879-6aa54d82-c73c-4197-a777-1697ba3fb5a1.png)
-_A Tuff generator, showing a modified Cobblestone generator with adjacent Blue Ice and Ash blocks added_
+_A Blackstone generator, showing a modified Cobblestone generator with adjacent Blue Ice and Ash blocks added_
 
 
 ## Blackstone
 Water contacting flowing Lava with adjacent Magma Block & Blue Ice
 
 ![image](https://user-images.githubusercontent.com/4029511/196045964-edb09d35-4def-4c46-ae37-7b27540c044d.png)
-_A Tuff generator, showing a modified Cobblestone generator with adjacent Blue Ice and Magma Block added_
+_A Blackstone generator, showing a modified Cobblestone generator with adjacent Blue Ice and Magma Block added_
 
 
 ## Smooth Basalt
@@ -40,8 +40,8 @@ _A Smooth Basalt generator, showing a modified Cobblestone generator with Soul S
 
 
 ## Calcite
-Water contacting Lava with adjacent Magma Block & Blue Ice and a Bone Block below
-![image](https://user-images.githubusercontent.com/4029511/196047523-aae164da-bc1b-4ec6-8c90-e4b9418e6088.png)
+Water contacting Lava with adjacent Magma Block & Blue Ice and a Bone Block below; note that the bone block must be oriented so that the circular pattern is facing up, else this will generate Blackstone
+![image](https://user-images.githubusercontent.com/4029511/196047953-a2143764-0033-4e6d-b5b1-ddb93f6d76ea.png)
 _A Calcite generator, showing a modified Cobblestone generator with a Bone Block below and adjacent Magma Block and Blue Ice added_
 
 
