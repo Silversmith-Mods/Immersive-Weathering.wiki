@@ -1,6 +1,9 @@
 ## Ivy
 
-Ivy has a chance to generate on tree trunks in Forests and in wet biomes. What biomes Ivy occurs in is configurable using using datapacks.
+Ivy has a chance to generate on tree trunks in [forests](World-Generation#Ivy). What biomes Ivy occurs in is configurable using datapacks.
+
+![image](https://user-images.githubusercontent.com/4029511/196010055-7904c629-db9f-4224-b306-9fa8057cc986.png)
+_Giant spruce trees with Ivy growing up the trunks_
 
 
 ***
@@ -10,6 +13,8 @@ Ivy has a chance to generate on tree trunks in Forests and in wet biomes. What b
 ## Mossy Stone & Bricks
 
 Stone and brick blocks, slabs, and walls now have mossy variations, [which can spread to nearby blocks](Natural-Growth-Features#Moss-Growth).
+
+
 
 
 ***
@@ -76,9 +81,15 @@ Rooted Grass Blocks have a chance to form beneath Saplings within their appropri
 ### Humus
 Slowly form underneath tall deciduous [Leaf Piles](Blocks#Leaf-Piles) and [in dark forests](World-Generation#Humus)
 
+![image](https://user-images.githubusercontent.com/4029511/196010619-506d4eee-970d-4ef8-8d2c-c99687b9dd67.png)
+_A Dark Forest biome with a patch of Humus with [Dark Oak Leaf Piles](Blocks#Leaf-Piles) on top and [Ivy](#Ivy) growing on a nearby Dark Oak trunk_
+
 
 ### Vertisol & Cracked Mud
 Generate in [hot, dry biomes](World-Generation#Vertisol-&-Cracked-Mud).
+
+![image](https://user-images.githubusercontent.com/4029511/196009928-9ffd4e53-4abb-45eb-b8e6-2f95b6379322.png)
+_Badlands with a dry lakebed feature added by Immersive Weathering showing Vertisol and Cracked Mud_
 
 
 ### Fluvisol & Silt
@@ -91,7 +102,11 @@ _Hydrated Silt and Fluvisol occurring in a Swamp biome during rain_
 
 ### Cryosol & Permafrost 
 
-Villagers will not take damage from the dangerously cold Permafrost. Generate in [frozen biomes](World-Generation#Cryosol-&-Permafrost).
+Permafrost causes cold damage on contact*, like Powder Snow. Villagers will not take damage from the dangerously cold Permafrost. Cryosol and Permafrost generate in [frozen biomes](World-Generation#Cryosol-&-Permafrost).
+(*not currently working in version 3.0.2)
+
+![2022-10-15_18 56 55](https://user-images.githubusercontent.com/4029511/196010542-eb0f5dc5-d4dd-418e-b12b-7062a8853bff.png)
+_The edge of a Taiga biome with Permafrost, Cryosol, Snow, and snow-capped Grass Blocks on the ground and [Icicles](Blocks#Icicles) on the trees_
 
 
 ***
@@ -149,6 +164,9 @@ Thin Ice will crack and break if you step on it, dumping you into [Freezing Wate
 ## Charred Wood
 
 Charred blocks have a chance to form when fire burns wooden logs, planks, slabs, stairs, fences, and fence gates. Lighting them with a Flint and Steel will change the texture to an animated smouldering version. Charred blocks cannot catch fire or be used as fuel in a Furnace.
+
+![image](https://user-images.githubusercontent.com/4029511/196011718-a0e22a23-790d-46c6-821f-60ef41c38fc4.png)
+_The remains of a burned Woodland Mansion with many plain and smoldering Charred Planks visible as well as some [Ash](#Ash)_
 
 
 ***
