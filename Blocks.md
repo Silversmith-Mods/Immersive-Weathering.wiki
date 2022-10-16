@@ -15,13 +15,11 @@ _Giant spruce trees with Ivy growing up the trunks_
 Stone and brick blocks, slabs, and walls now have mossy variations, [which can spread to nearby blocks](Natural-Growth-Features#Moss-Growth).
 
 
-
-
 ***
 
 ## Leaf Piles
 
-Leaves can be broken instantly by hand which will occasionally drop Sticks. Leaf Piles can also be collected in survival mode by using Shears or Silk Touch. 
+Leaves can be broken instantly by hand which will occasionally drop Sticks or, in the case of Flowering Azalea Leaf Piles, [Azalea Flowers](Items#Azalea-Flowers). Leaf Piles can also be collected in survival mode by using Shears or Silk Touch. Piles can also be made from [Azalea Flowers](Items#Azalea-Flowers) by crafting three in a row.
 
 Leaf piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken.
 
@@ -38,9 +36,9 @@ See also [where to find Leaf Piles](Natural-Growth-Features#Leaf-Piles).
 
 ### Mulch
 
-Mulch is a fertile block on which you can plant crops without the need to till it. Crops planted on mulch will never grow [weeds](Features#Weeds). 
+Mulch is a fertile block on which you can plant crops (including many modded crops and Sugar Cane when soaked) without the need to till it. Crops planted on mulch will never grow [weeds](Features#Weeds). 
 
-Mulch can be soaked by hand via a Water Bucket, by the rain, by being next to Water, or by being placed in a humid biome like Jungles or Swamps. Mulch will not remain soaked if you break it. When soaked, Mulch will increase the growth speed of any crops placed on it, except Beetroots.
+Mulch can be soaked by hand via a Water Bucket, by the rain, by being directly next to Water, or by being placed in a humid biome like Jungles or Swamps. Mulch will not remain soaked if you break it. When soaked, Mulch will increase the growth speed of any crops placed on it, except Beetroots.
 
 ![image](https://user-images.githubusercontent.com/81661263/170796861-c931e6f6-106c-46f1-b876-1837dce8120b.png)
 
@@ -189,7 +187,10 @@ Soot forms in thin layers on vertical surfaces above campfires, but is purely ae
 
 Sand and Red Sand Piles can be crafted from Sand and Red Sand blocks in a row of three. Sand Piles will break and drop as items when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like Snow.
 
-Over time a Sandstone (or Red Sandstone) block in the rain with air below it will drop Sand Piles.
+Over time a Sandstone (or Red Sandstone) block in the rain with air below it will drop Sand Piles (not currently working in version 3.0.2)
+
+![2022-10-15_22 08 21](https://user-images.githubusercontent.com/4029511/196014554-d54a0b88-3cb7-4624-8ca1-3aaa612a5b3b.png)
+_Sand Piles appearing in a Desert biome_
 
 
 ***
@@ -203,7 +204,16 @@ Fulgurite and Vitrified Sand have a chance to generate nearby when lightning str
 
 ## Plate & Cut Iron
 
-Immersive Weathering adds two sets of iron blocks, Plate Iron & Cut Iron, stair and slab versions of each, and their waxed variants. Instead of oxidizing, these blocks [rust](Natural-Growth-Features#Rust), which has its own unique mechanics.
+Immersive Weathering adds two sets of iron blocks, Plate Iron and Cut Iron, stair and slab versions of each, and their waxed variants. Instead of oxidizing, these blocks [rust](Natural-Growth-Features#Rust), which has its own unique mechanics. They can be waxed using either Honeycomb or [Tallow](Items#Tallow).
+
+![image](https://user-images.githubusercontent.com/4029511/196014500-7cfd70d8-ebc5-4a2e-81aa-7c6098d61075.png)
+_Crafting Plate Iron from Blocks of Iron_
+
+![image](https://user-images.githubusercontent.com/4029511/196014509-f9879a52-2e56-4f97-9084-ae767ce4d1d2.png)
+_Crafting Cut Iron from Plate Iron_
+
+![2022-10-15_21 46 20](https://user-images.githubusercontent.com/4029511/196013997-7f892152-3a47-47fc-aa01-3cbe7e68983f.png)
+_Various [rustable](Natural-Growth-Features#Rust) blocks added by Immersive Weathering, including Plate Iron and Cut Iron and showing the particle effect from using [Steel Wool](Items#Steel-Wool) to remove a layer of rust_
 
 
 ***
@@ -212,14 +222,21 @@ Immersive Weathering adds two sets of iron blocks, Plate Iron & Cut Iron, stair 
 
 ## More Walls
 
-Immersive weathering adds Stone, Prismarine, and Dark Prismarine walls.
+Immersive weathering adds Stone, Prismarine Brick, Cracked Prismarine Brick, and Dark Prismarine walls.
+
+![2022-10-15_21 58 52](https://user-images.githubusercontent.com/4029511/196014299-91fe4215-f940-4cc1-9bb2-fb18da9296eb.png)
 
 
 ## Cracked Bricks
 
 Immersive Weathering adds a cracked version of Bricks, Stone Bricks, Deepslate Bricks, Blackstone Bricks, Nether Bricks, End Stone Bricks, Prismarine bricks, and Deepslate tiles. This includes the stair, slab, and walls for each type. [Cracks can also form and spread over time](Features#Block-Cracking).
 
+![image](https://user-images.githubusercontent.com/81661263/170774162-626994ce-48c5-4f89-bf4f-147c1cdfde5f.png)
+
 
 ## Chiseled Prismarine Bricks
 
-Chiseled Prismarine Bricks can be obtained by crafting together two Prismarine Brick Slabs.
+Chiseled Prismarine Bricks can be obtained by crafting together two Prismarine Brick Slabs or by using a Stonecutter to cut Prismarine Bricks.
+
+![image](https://user-images.githubusercontent.com/4029511/196014151-7f104b91-9c60-4ccd-823e-c7685b43ba37.png)
+
