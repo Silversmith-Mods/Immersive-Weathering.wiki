@@ -111,13 +111,14 @@ _The edge of a Taiga biome with Permafrost, Cryosol, Snow, and snow-capped Grass
 
 ## Icicles
 
-Icicles are sharp ice spikes that grow under surfaces that get snowed on, and act as basically icy Dripstone. They do the same damage as dripstone, but they also react to vibrations & any kind of projectile will make them fall. Being hit by and falling on an Icicle will give you Frostbite, as if you fell into Powder Snow. Icicles also melt from light just like normal ice, so be careful near them.
+Icicles are sharp ice spikes that grow under surfaces that get snowed on, and act as basically icy Dripstone. They do the same damage as dripstone, but they also react to vibrations & any kind of projectile will make them fall. Being hit by or falling on an Icicle will give you Frostbite, as if you fell into Powder Snow. Icicles also melt from light just like normal ice, so be careful near them.
 
 To harvest Icicles you will need Silk Touch. You can then eat icicles for about 3 seconds of fire resistance. Tasty!
 
-For where to find Icicles, see [Natural Growth Features](Natural-Growth-Features#Icicles).
+For where to find Icicles, see [Natural Growth Features](Natural-Growth-Features#Icicles) and [World Generation](World-Generation#Icicles)
 
 ![image](https://user-images.githubusercontent.com/81661263/170806243-1b983e94-d6b9-437e-b68e-eb20d1e22f96.png)
+_A cottage with Icicles that have [formed under the eaves](Natural-Growth-Features#Icicles)_
 
 ![image](https://user-images.githubusercontent.com/81661263/170806575-3d4aa70d-1dd8-4e4c-b5d3-8d16732ff21a.png)
 
@@ -173,12 +174,12 @@ _The remains of a burned Woodland Mansion with many plain and smoldering Charred
 
 ### Ash
 
-When any block burns, it has a chance to turn into an ash layer. Ash can be stacked like snow and falling piles of ash will break and drop as items when landing on a partial block (like a lower half slab or a torch). Ash is also dropped as an item by Blazes.
+When any block burns, [it has a chance to turn into an ash layer](Natural-Growth-Features#Ash). Ash can be stacked like snow and falling piles of ash will break and drop as items when landing on a partial block (like a lower half slab or a torch). Ash is also dropped as an item by Blazes.
 
 
 ## Soot
 
-Soot forms in thin layers on vertical surfaces above campfires, but is purely aesthetic and will not drop items.
+Soot [forms in thin layers on vertical surfaces above campfires](Natural-Growth-Features#Soot), but is purely aesthetic and will not drop items.
 
 
 ***
@@ -197,7 +198,15 @@ _Sand Piles appearing in a Desert biome_
 
 ## Vitrified Sand & Fulgurite
 
-Fulgurite and Vitrified Sand have a chance to generate nearby when lightning strikes Sand. See also [lightning strike converstions](Natural-Growth_Features#Lightning-Strikes).
+Fulgurite and Vitrified Sand have a chance to [generate nearby when Lightning strikes Sand](Natural-Growth-Features#Vitrified-Sand-&-Fulgurite). Vitrified Sand can also form where Lava or Flowing Lava contacts Sand.
+
+Vitrified Sand is slightly translucent to the eye and not a solid block for Redstone purposes, unlike Sand, and does not fall when the block below it is removed.
+
+![image](https://user-images.githubusercontent.com/4029511/196042373-dd65c8a0-57b7-4eed-874a-5d938244670e.png)
+_[Fulgurite formations and Vitrified Sand](Natural-Growth-Features#Vitrified-Sand-&-Fulgurite) and Fire remaining after a lightning strike in a Desert biome_
+
+![image](https://user-images.githubusercontent.com/4029511/196042655-656390f7-3801-44e4-8d65-39a662d7bc63.png)
+_Flowing Lava in a desert Biome showing surrounding formations of [Vitrified Sand](Natural-Growth-Features#Vitrified-Sand-&-Fulgurite), with some [Vertisol](World-Generation#Vertisol-&-Cracked-Mud) in the background_
 
 
 ***
