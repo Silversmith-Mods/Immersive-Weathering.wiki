@@ -10,6 +10,12 @@ _Giant spruce trees with Ivy growing up the trunks_
 
 ## Moss
 
+Moss can be applied to items using the [Moss Clump](Items#Moss-Clumps) items. For blocks that have a mossy state, this will convert them; otherwise it will form a mossy overlay on the surface much like Glow Lichen. Both this new surface moss and the moss from mossy block variations can be re-collected using Shears, yielding a [Moss Clump](Items#Moss-Clumps) item. Moss placed this way as well as moss that forms as a result of contact with water can [spread over time](Natural-Growth-Features#Moss-Growth).
+
+![image](https://user-images.githubusercontent.com/4029511/196043925-babe2991-19cf-4176-a709-1aa68084c109.png)
+_A Lush Cave biome showing [naturally generated](World-Generation#Lush-Caves-Moss) patches of surface moss_
+
+
 ## Mossy Stone & Bricks
 
 Stone and brick blocks, slabs, and walls now have mossy variations, [which can spread to nearby blocks](Natural-Growth-Features#Moss-Growth).
@@ -19,15 +25,23 @@ Stone and brick blocks, slabs, and walls now have mossy variations, [which can s
 
 ## Leaf Piles
 
-Leaves can be broken instantly by hand which will occasionally drop Sticks or, in the case of Flowering Azalea Leaf Piles, [Azalea Flowers](Items#Azalea-Flowers). Leaf Piles can also be collected in survival mode by using Shears or Silk Touch. Piles can also be made from [Azalea Flowers](Items#Azalea-Flowers) by crafting three in a row.
+Leaf piles [form over time](Natural-Growth-Features#Leaf-Piles) and fall when Leaves blocks decay. Rates for both are [configurable](Customization). Leaf Piles can also be crafted using three of their respective Leaves blocks in a row and Azalea Flower Piles from [Azalea Flowers](Items#Azalea-Flowers) by crafting three in a row.
 
-Leaf piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken.
+Leaf piles on the ground create a Slowing effect for players but can be broken instantly by hand, which will occasionally drop Sticks or, in the case of Flowering Azalea Leaf Piles, [Azalea Flowers](Items#Azalea-Flowers). Leaf Piles can also be collected in survival mode by using Shears or Silk Touch.
 
-Podzol will slowly form underneath tall piles of spruce leaves and [humus](Blocks#Humus) under tall piles of deciduous leaves.
+Leaf piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken, and stack onto Leaf Piles of the same type.
 
-Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block.
+Podzol will slowly form underneath tall piles of spruce leaves and [Humus](Blocks#Humus) under tall piles of deciduous leaves.
 
-See also [where to find Leaf Piles](Natural-Growth-Features#Leaf-Piles).
+
+![image](https://user-images.githubusercontent.com/4029511/196242949-4b1e7b97-30a5-4ba3-83e1-64c3c38f91a6.png)
+_Crafting 6 Oak Leaf Piles from Oak Leaves blocks_
+
+![image](https://user-images.githubusercontent.com/4029511/196242743-8baf8f14-2d45-4855-9da0-0d9f3b03b207.png)
+_Jungle Leaf Piles stacked to various sizes on a backdrop of Sand_
+
+![image](https://user-images.githubusercontent.com/4029511/196240588-05b1d8b1-56e1-4b8f-8937-50530ed57e64.png)
+_Mangrove Leaf Piles forming under Mangrove Leaves in a Mangrove Swamp biome_ 
 
 
 ***
@@ -213,7 +227,7 @@ _Flowing Lava in a desert Biome showing surrounding formations of [Vitrified San
 
 ## Plate & Cut Iron
 
-Immersive Weathering adds two sets of iron blocks, Plate Iron and Cut Iron, stair and slab versions of each, and their waxed variants. Instead of oxidizing, these blocks [rust](Natural-Growth-Features#Rust), which has its own unique mechanics. They can be waxed using either Honeycomb or [Tallow](Items#Tallow).
+Immersive Weathering adds two sets of iron blocks, Plate Iron and Cut Iron, stair and slab versions of each, and their waxed variants. Instead of oxidizing, these blocks [rust](Natural-Growth-Features#Rust), which has its own unique mechanics. They can be waxed using either Honeycomb or [Tallow](Items#Tallow), preventing the block from rusting further & freezing it in the state of rust it is in. Plate and Cut Iron (including the rusted variants) can also be smelted into single iron ingots to recover some of the materials, although you may need to remove any wax using an axe first.
 
 ![image](https://user-images.githubusercontent.com/4029511/196014500-7cfd70d8-ebc5-4a2e-81aa-7c6098d61075.png)
 _Crafting Plate Iron from Blocks of Iron_
