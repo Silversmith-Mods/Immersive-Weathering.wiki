@@ -41,7 +41,7 @@ Other blocks in the #immersive_weathering:mossable tag (which can be [[configure
 
 ## Rust
 
-Both [Plate Iron & Cut Iron](Blocks#Rustable-Blocks) blocks have the ability to rust over time. However, unlike copper oxidization, rust depends on the level of moisture touching the block, not the amount of time it has existed in the world.
+Both [Plate Iron & Cut Iron](Blocks#Plate-&-Cut-Iron) blocks have the ability to rust over time. However, unlike copper oxidization, rust depends on the level of moisture touching the block, not the amount of time it has existed in the world.
 
 Vanilla Iron Blocks will not rust, as they are storage blocks, but Iron Doors, Iron Bars, & Iron Trapdoors will. Every rustable block can be waxed with Honeycomb or [Tallow](Items#Tallow), preventing it from rusting further & freezing it in the state of rust it is in.
 
