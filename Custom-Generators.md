@@ -23,6 +23,7 @@ _A Granite generator, showing a modified Cobblestone generator with adjacent Smo
 
 ### Crying Obsidian
 Water flowing onto Lava source blocks with adjacent Soul Fire
+
 Note that this does consume the Lava Source Block and that Soul Campfires will not work; it must be Soul Fire burning on top of Soul Sand or Soul Soul
 
 ![image](https://user-images.githubusercontent.com/4029511/196047088-3f0b9b03-27c8-45b0-be85-4261f7894ee3.png)
@@ -37,6 +38,7 @@ _A vanilla Basalt generator shown from the diagonal, with Lava flowing into a sp
 
 ### Tuff
 Water contacting flowing Lava adjacent to Blue Ice and Ash layers or Ash Blocks
+
 Note that because Ash falls, it needs to be supported by a block underneath
 
 ![image](https://user-images.githubusercontent.com/4029511/196090357-1d2908df-591d-427a-8618-a4c58a14e883.png)<br>
@@ -52,6 +54,7 @@ _A Blackstone generator, showing a modified Cobblestone generator with adjacent 
 
 ### Calcite
 Flowing Lava with adjacent Magma Block & Blue Ice and a Bone Block below
+
 Note that the bone block must be oriented so that the circular pattern is facing up, else this will generate Blackstone
 
 ![image](https://user-images.githubusercontent.com/4029511/196091026-96ea2472-e724-4ed8-b208-4150016e03d3.png)<br>
@@ -69,6 +72,7 @@ _A Smooth Basalt generator, showing a modified combination of Cobblestone + Basa
 
 ### Magma Block
 Lava with an upwards bubble column (Soul Sand with a Water Source Block above) beneath it
+
 Note that if the Lava is allowed to flow downwards into the bubble column (by including a space of air between them) the Lava Source Block will not be consumed, however placing Lava using a Lava Bucket directly above an upwards bubble column will convert the Lava Source Block into a Magma Block)
 
 ![image](https://user-images.githubusercontent.com/4029511/196046643-21d086ee-3f89-4131-b518-8a5a10b278bb.png)<br>
@@ -76,7 +80,18 @@ _A Magma Block generator with a Soul Sand block on the bottom, a Water Source Bl
 
 
 ### Terracotta
-Lava source blocks or flowing lava contacting Clay blocks
+Lava source blocks or flowing Lava contacting Clay blocks
 
-![image](https://user-images.githubusercontent.com/4029511/196046914-afb9b926-cc42-4f73-b6e3-483b0a2c8fda.png)<br>
+![image](https://user-images.githubusercontent.com/4029511/196093360-f1cdb213-158e-40a7-bd33-f462c87dc08c.png)<br>
 _A Lava Source Block flowing into an adjacent block, showing two converted Clay blocks which have become Teracotta_
+
+
+### Vitrified Sand
+Lava source blocks or flowing Lava contacting Sand
+
+![image](https://user-images.githubusercontent.com/4029511/196093249-a965cb4c-37d9-49b4-a2c8-4beb96d2e634.png)<br>
+_A Lava Source Block flowing into an adjacent block, showing two converted Sand blocks which have become [Vitrified Sand](Blocks#Vitrified-Sand)_
+
+
+### Block Cracking
+[Blocks with a cracked state](Blocks#Cracked-Bricks) can also [crack over time](Natural-Growth-Features#Block-Cracking) when placed next to Lava or Fire
