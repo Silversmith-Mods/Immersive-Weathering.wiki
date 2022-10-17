@@ -14,6 +14,9 @@ _Two fossil formations and some [Cracked Mud](#Vertisol-&-Cracked-Mud) in a cave
 
 #### Badlands Caves
 
+![2022-10-17_17 18 30](https://user-images.githubusercontent.com/4029511/196285549-8a16d37c-542f-497c-a45f-b18f3ed291b1.png)
+_An underground cave lake in a Badlands biome, showing Terracotta, [Cracked Mud](#Vertisol-&-Cracked-Mud), Sandstone, and [Sand Piles](Blocks#Sand-Piles)_
+
 ![2022-10-17_17 02 41](https://user-images.githubusercontent.com/4029511/196282980-b018dfd6-33b5-4d98-b176-359594a1cf05.png)
 _A large cavern in the Badlands lit by Lanterns showing two Fossils_
 
@@ -39,6 +42,9 @@ These caves form in Frozen Peaks & Ice Spike biomes and are encrusted with large
 
 ![image](https://user-images.githubusercontent.com/4029511/196279917-9eaba159-a773-439f-9e71-0f72562e6a89.png)
 _A large cavern below a Dark Forest biome showing Hanging Roots on the surface of the cavern_
+
+![2022-10-17_17 33 03](https://user-images.githubusercontent.com/4029511/196288495-d7e01441-c90a-4ef3-8eef-18ef52d6352c.png)
+_A cross-section of caves under a Dark Forest biome in spectator mode, showing a Rooted Cave in the top right and center, a Dripstone Cavern towards the upper left, a Lush Cave to the bottom left, several Amethyst Geodes, and [Moss](Blocks#Moss) growing in watery caves on the bottom right and middle left_
 
 
 ***
