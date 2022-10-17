@@ -17,6 +17,8 @@ These caves form in Frozen Peaks & Ice Spike biomes and are encrusted with large
 
 ![image](https://user-images.githubusercontent.com/81661263/170806807-2d16dcb9-cff7-4d27-8648-2c7a94620cd0.png)
 
+![image](https://user-images.githubusercontent.com/4029511/196245411-005e3df1-fae0-45f0-bd7e-7575851251c8.png)
+
 
 ### Lush Caves Moss
 
