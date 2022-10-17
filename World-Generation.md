@@ -1,13 +1,21 @@
-_(WIP; needs screenshots and descriptions for Badlands and Rooted Caves)_
-
 ## Caves
 
-### Underground Deserts
-#### Fossils
-Fossils form under desert biomes, in addition to the Nether
+### Fossils
+Fossils form under hot, dry biomes, in addition to the Nether:
+
+#### Desert Caves
+
+![image](https://user-images.githubusercontent.com/4029511/196275837-b0149cd3-82f2-46c5-887b-25c4dd1a2284.png)
+_A Desert biome cave with Terracotta, Sandstone, and [Cracked Mud](#Vertisol-&-Cracked-Mud) lit by Lanterns with part of a Mineshaft visible_
 
 ![2022-10-15_20 02 06](https://user-images.githubusercontent.com/4029511/196011863-a4537306-38ce-42ff-8d72-e132811f3c58.png)
-_Two fossil formations and some [Cracked Mud](#Vertisol-&-Cracked-Mud) in a cave underneath the Desert (as seen with the Night Vision effect)_
+_Two fossil formations and some [Cracked Mud](#Vertisol-&-Cracked-Mud) in a cave underneath the Desert biome (as seen with the Night Vision effect)_
+
+
+#### Badlands Caves
+
+![2022-10-17_17 02 41](https://user-images.githubusercontent.com/4029511/196282980-b018dfd6-33b5-4d98-b176-359594a1cf05.png)
+_A large cavern in the Badlands lit by Lanterns showing two Fossils_
 
 
 ### Frosty Caves
@@ -27,14 +35,16 @@ These caves form in Frozen Peaks & Ice Spike biomes and are encrusted with large
 ![image](https://user-images.githubusercontent.com/4029511/196043934-e71c22fd-0f77-42a1-8299-c88bdf1df68a.png)
 
 
-### Badlands Caves
-
 ### Rooted Caves
+
+![image](https://user-images.githubusercontent.com/4029511/196279917-9eaba159-a773-439f-9e71-0f72562e6a89.png)
+_A large cavern below a Dark Forest biome showing Hanging Roots on the surface of the cavern_
 
 
 ***
 
 ## Surface Generation
+
 Immersive Weathering adds various types of surface soil blocks to different biomes during world generation, similar to how Podzol generates in the Old Growth Taiga and Bamboo Jungle biomes in vanilla Minecraft:
 
 ### Humus
