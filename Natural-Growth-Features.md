@@ -68,14 +68,69 @@ _Plate iron structure fully weathered after rain & a large amount of time_
 
 ## Regrowth
 
-(WIP: varies per biome; add a table that says what grows where and on what grass-like blocks)
+Grass*, Podzol, and other surface blocks (including Mycelium) will regrow grass, ferns, or other appropriate foliage (including Saplings in forest biomes on [Rooted Grass](Blocks#Rooted-Grass-Block)) over time. What grows over time in what biomes is configurable using the [datapack system|Customization]. See below for biome- and surface-specific block growths.
 
-Grass, podzol, and other surface blocks (including mycelium) will regrow grass, ferns, and biome-appropriate foliage (including saplings in forest biomes) over time. What grows over time in what biomes is configurable using using the [[datapack system|Datapack-System]]. Mycelium will also spread over grass blocks and vice versa, and grass also grows into tall grass. 
+Mycelium will also spread over grass blocks and vice versa (which can be changed in the [configs](Customization)), and Grass also grows into Tall Grass and Ferns into Large Ferns. Rooted Dirt can also grow Hanging Roots beneath and around it.
+
+
+### Grassy Regrowth
+
+| Biome      | Grows on Grass Blocks* |
+|------------|--------|
+| All Biomes | Grass |
+| Plains | Dandelion, Azure Bluet, Oxeye Daisy, Cornflower, Pumpkin, Weeds |
+| Sunflower Plains | Dandelion, Poppy, Azure Bluet, Oxeye Daisy, Cornflower, Sunflower |
+| Jungle, Sparse Jungle | Dandelion, Fern, Melon |
+| Bamboo Jungle | Bamboo Sapling, Fern, Melon |
+| Badlands, Eroded Badlands, Desert | Dead Bush |
+| Wooded Badlands, Savanna, Savanna Plateau, Windswept Savanna | Dead Bush | 
+| Forest, Windswept Forest | Poppy, Lily of the Valley, Azure Bluet, Peony |
+| Dark Forest | Red Mushroom, Brown Mushroom, Poppy, Rose Bush, and (very rarely) Carved Pumpkins on Dark Oak Fenceposts |
+| Birch Forest, Old Growth Birch Forest | Weeds, Brown Mushroom, Dandelion, Lily of the Valley, Cornflower, Lilac |
+| Flower Forest | Red, White, Orange, and Pink Tulips; Allium, Lily of the Valley, Peony, Lilac, Rose Bush | 
+| Taiga, Snowy Taiga | Fern, Sweet Berry Bush |
+| Old Growth Spruce Taiga, Old Growth Pine Taiga | Fern, Red Mushroom, Brown Mushroom |
+| Swamp | Blue Orchid |
+| Lush Caves | Azalea, Flowering Azalea |
+
+*spreads from blocks in #immersive_weathering:grass_spread_source including by default Grass, Tall Grass, Weeds, Ferns, and Large Ferns, which means grass must grow first for these other things to appear
+
+
+### Sapling Regrowth
+
+| Biome | Grows on [Rooted Grass](Blocks#Rooted-Grass-Block) |
+|-------|-----------------|
+| Birch Forest, Old Growth Birch Forest | Birch Sapling |
+| Forest, Windswept Forest, Flower Forest | Oak Sapling, Birch Sapling |
+| Jungle, Sparse Jungle | Jungle Sapling |
+| Taiga, Snowy Taiga | Spruce Sapling |
+| Wooded Badlands, Savanna, Savanna Plateau, Windswept Savanna | Acacia Sapling |
+
+
+### Soil Type Regrowth
+
+| Soil Type | Grows |
+|-----------|-------|
+| [Humus](Blocks#Humus) | Grass, Red Mushroom |
+| Podzol | Fern, Brown Mushroom |
+| Mycelium | Red Mushroom, Brown Mushroom |
+
+
+### Coral Regrowth
+
+Coral in warm ocean biomes will slowly regrow fans of the appropriate type (and very occasionally a wet sponge).
 
 
 ### Nether Regrowth
 
-Nether Wart Blocks will slowly regrow Weeping Vines, Warped Wart Blocks will slowly grow Wwisting Bines, and Warped Nylium and Crimson Nylium will regrow their respective Fungus and Roots.
+| Surface Type | Grows** |
+|--------------|-------|
+| Warped Nylium | Warped Roots, Warped Fungus, and occasionally Crimson Fungus |
+| Crimson Nylium | Crimson Roots, Crimson Fungus, and occasionally Warped Fungus |
+| Nether Wart Blocks | Weeping Vines |
+| Warped Wart Blocks | Twisting Vines |
+
+**These things grow regardless of dimension
 
 
 ***
@@ -135,11 +190,6 @@ Spreads over the surface of water in snowy biomes and frozen oceans. (WIP: For n
 
 
 ***
-
-## Coral
-
-Coral in warm ocean biomes will slowly regrow fans of the appropriate type (and very occasionally a wet sponge).
-
 
 ## Piling Sand
 
