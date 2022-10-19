@@ -77,6 +77,19 @@ Drinking it is a terrible idea, why do you ask?
 
 ***
 
+## Sand and Red Sand
+
+Sand and Red Sand items can be crafted from Sand and Red Sand blocks in a row of three, and can be crafted back into Sand and Red Sand in a 2x2 grid at a loss. When placed, they become [Sand Piles](Blocks#Sand-Piles), which can be generated using Water and Sandstone.
+
+![image](https://user-images.githubusercontent.com/4029511/196572022-9865b3d3-5df2-4c7b-96ad-9dfd3e41ec00.png)
+_Crafting Sand items from Sand blocks in a row of three_
+
+![image](https://user-images.githubusercontent.com/4029511/196572120-5f5123dc-7cc7-4af6-baf6-011606ea518e.png)
+_Crafting Sand items in a 2x2 grid back into Sand blocks_
+
+
+***
+
 ## Tallow
 
 Tallow is an animal-sourced Honeycomb alternative that can be used to preserve the state of both vanilla copper and [rustable blocks](Features#Rustable-Blocks) from Immersive Weathering.
