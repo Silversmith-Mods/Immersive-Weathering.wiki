@@ -1,5 +1,3 @@
-(WIP; needs information pulled from other pages and more screenshots)
-
 ## Block Cracking
 
 When brick blocks are exposed to intense heat from Fire or Lava, they will become their cracked variant. Cracks can spread from cracked blocks outwards, forming interesting crack formations along walls. Cracks are coded specifically so there is never a solid wall of [cracked blocks](Blocks#Cracked-Bricks): they will be spaced out. Many aspects of block cracking can be changed in the common config file, including how uniform cracks can be and whether they require air exposure to crack.
@@ -17,13 +15,13 @@ _A row of cracked bricks were added for the first three rows, the middle ones re
 
 ## Moss Growth
 
-Over time, moss will grow on stone blocks when exposed to air and nearby water, including when rain touches these blocks. Using a flint & steel on a mossable block will prevent it from growing moss.
+Over time, moss will grow on stone blocks when exposed to air and nearby water, including when rain touches these blocks. For blocks with an existing mossy state, the block will be converted to its mossy variety.
 
-Shearing mossy blocks or moss overlays from Immersive Weathering will drop a [Moss Clump](Items#Moss-Clump). 
+Using a Flint and Steel on a mossable block will prevent it from growing moss. 
 
-For vanilla blocks with an existing mossy state, the block will be converted to its mossy variety. 
+Using Shears on mossy blocks or moss overlays from Immersive Weathering will drop a [Moss Clump](Items#Moss-Clump) which can be used to apply moss to any block. 
 
-These include:
+Blocks that will be converted when mossed include:
 * Cobblestone --> Mossy Cobblestone
 * Stone Bricks --> Mossy Stone Bricks
 * Stone --> Mossy Stone
@@ -47,30 +45,37 @@ Vanilla Iron Blocks will not rust, as they are storage blocks, but Iron Doors, I
 
 Rusty doors & trapdoors have a special functionality, their level of rust affects the time they take to close. Exposed doors & trapdoors have a slight delay, Weathered ones have a longer one, & fully Rusted ones are toggle only, and do not close when unpowered.
 
-If you want to repair rusted blocks, you're gonna have a problem, as you can only scrape the rust off Exposed iron blocks. Further rust levels are too damaged to salvage, paralleling real-life rust. However, you may smelt rusted blocks into single iron ingots to recoup some of what you spent on them. You can use [steel wool](Items#Steel-Wool) (creative only) to scrape any level of rust, but there isn't an included crafting recipe for Steel Wool as it's intended to be a creative mode item.
+If you want to repair rusted blocks, you're gonna have a problem, as you can only scrape the rust off Exposed iron blocks. Further rust levels are too damaged to salvage, paralleling real-life rust. However, you may smelt rusted blocks into single iron ingots to recoup some of what you spent on them. You can use [steel wool](Items#Steel-Wool) (Creative only) to scrape any level of rust, but there isn't an included crafting recipe for Steel Wool as it's intended to be a Creative Mode item.
 
 Rustable blocks:
 * Iron Door
 * Iron Trapdoor
 * Iron Bars
-* new Plate Iron blocks, stairs, and slabs
-* new Cut Iron blocks, stairs, and slabs
-
-See also [Plate & Cut Iron](Blocks#Plate-&-Cut-Iron)
+* new [Plate Iron](Blocks#Plate-&-Cut-Iron) blocks, stairs, and slabs
+* new [Cut Iron](Blocks#Plate-&-Cut-Iron) blocks, stairs, and slabs
 
 ![image](https://user-images.githubusercontent.com/81661263/170778668-b965b97f-e770-40e5-ab07-5744afaa48ea.png)
 
 ![image](https://user-images.githubusercontent.com/81661263/170778323-b8dde378-2a9c-48c0-8135-07d9ac770250.png)
-_Plate iron structure fully weathered after rain & a large amount of time_
+_[Plate Iron](Blocks#Plate-&-Cut-Iron) structure fully weathered after rain & a large amount of time_
 
 
 ***
 
 ## Regrowth
 
-Grass*, Podzol, and other surface blocks (including Mycelium) will regrow grass, ferns, or other appropriate foliage (including Saplings in forest biomes on [Rooted Grass](Blocks#Rooted-Grass-Block)) over time. What grows over time in what biomes is configurable using the [datapack system|Customization]. See below for biome- and surface-specific block growths.
+Grass*, Podzol, and other surface blocks (including Mycelium) will regrow Grass, Ferns, or other appropriate foliage (including Saplings in forest biomes on [Rooted Grass](Blocks#Rooted-Grass-Block)) over time. What grows over time in what biomes is configurable using the [datapack system|Customization]. See below for biome- and surface-specific block growths.
 
-Mycelium will also spread over grass blocks and vice versa (which can be changed in the [configs](Customization)), and Grass also grows into Tall Grass and Ferns into Large Ferns. Rooted Dirt can also grow Hanging Roots beneath and around it.
+
+### Misc Regrowth
+* Mycelium spread over Grass Blocks (can be changed in the [configs](Customization)) 
+* Grass Blocks spread over Mycelium  (can be changed in the [configs](Customization)) 
+* [Rooted Grass](Blocks#Rooted-Grass) will form in Grass Blocks around the Logs at the base of trees
+* Rooted Dirt will form in Dirt around the Logs at the base of trees
+* Rooted Dirt can grow Hanging Roots beneath and around it
+* Grass grows into Tall Grass
+* Ferns grow into Large Ferns
+* Seagrass grows into Tall Seagrass
 
 
 ### Grassy Regrowth
@@ -93,7 +98,7 @@ Mycelium will also spread over grass blocks and vice versa (which can be changed
 | Swamp | Blue Orchid |
 | Lush Caves | Azalea, Flowering Azalea |
 
-*spreads from blocks in #immersive_weathering:grass_spread_source including by default Grass, Tall Grass, Weeds, Ferns, and Large Ferns, which means grass must grow first for these other things to appear
+*spreads from blocks in `#immersive_weathering:grass_spread_source` including by default Grass, Tall Grass, Weeds, Ferns, and Large Ferns, which means grass must grow first for these other things to appear
 
 
 ### Sapling Regrowth
@@ -111,26 +116,31 @@ Mycelium will also spread over grass blocks and vice versa (which can be changed
 
 | Soil Type | Grows |
 |-----------|-------|
-| [Humus](Blocks#Humus) | Grass, Red Mushroom |
-| Podzol | Fern, Brown Mushroom |
 | Mycelium | Red Mushroom, Brown Mushroom |
+| Podzol | Fern, Brown Mushroom |
+| [Humus](Blocks#Humus) | Grass, Red Mushroom |
+| [Vertisol](Blocks#Vertisol-&Cracked-Mud) | Dead Bush, Grass |
+| [Cryosol](Blocks#Cryosol-&-Permafrost) | Fern, Sweet Berry Bush |
+| [Cracked Mud](Blocks#Vertisol-&Cracked-Mud) in River biomes | Sugar Cane |
+| [Fluvisol-and-Silt](Blocks#Fluvisol-&-Silt), if under Water | Seagrass |
 
 
 ### Coral Regrowth
 
-Coral in warm ocean biomes will slowly regrow fans of the appropriate type (and very occasionally a wet sponge).
+Coral in Warm Ocean biomes will slowly regrow Fans of the appropriate type (and very occasionally a Wet Sponge).
 
 
 ### Nether Regrowth
 
-| Surface Type | Grows** |
+| Surface Type | Grows |
 |--------------|-------|
 | Warped Nylium | Warped Roots, Warped Fungus, and occasionally Crimson Fungus |
 | Crimson Nylium | Crimson Roots, Crimson Fungus, and occasionally Warped Fungus |
 | Nether Wart Blocks | Weeping Vines |
 | Warped Wart Blocks | Twisting Vines |
 
-**These things grow regardless of dimension
+![image](https://user-images.githubusercontent.com/4029511/196570919-a426825f-8b0f-4ad6-9677-798f3fa6c2a5.png)
+_A field of Warped Nylium in the Overworld, with Warped Roots, Warped Fungus, and the occasionally Crimson Fungus that have grown on it over time_
 
 
 ***
@@ -152,11 +162,9 @@ _An untended garden after quite a while_
 [Leaf Piles](Blocks#Leaf-Piles) will slowly form under Leaves blocks and drop from decaying Leaves blocks at [configurable rates](Customization). Humus will also slowly form underneath tall deciduous (Oak, Birch, Jungle, and Dark Oak) Leaf Piles and Podzol will slowly form underneath tall coniferous (Spruce) Leaf Piles.
 
 
-## Rooting
+## Mud Drying
 
-Rooted Dirt will form slowly in Dirt beneath the Logs at the base of trees over time.
-
-(WIP: Roots growing from rooted blocks)
+Mud placed in hot biomes will dry into [Cracked Mud](Blocks#Vertisol-&Cracked-Mud).
 
 
 ## Sapling Desiccation
@@ -186,14 +194,17 @@ In cold biomes, you may see [Frost](Blocks#Frost) building up at night on Glass 
 
 ## Thin Ice 
 
-Spreads over the surface of water in snowy biomes and frozen oceans. (WIP: For now, see [Thin Ice](Blocks#Thin-Ice))
+[Thin Ice](Blocks#Thin-Ice) spreads over the surface of Water in snowy biomes and frozen oceans. Beware - it will crack and break when stepped on without Frost Walker or Feather Falling!
 
 
 ***
 
 ## Piling Sand
 
-Over time a Sandstone (or Red Sandstone) block in the rain with air below it will drop [Sand Piles](Blocks#Sand-Piles).
+Over time a Sandstone (or Red Sandstone) block with Water above and space below it will drop [Sand Piles](Blocks#Sand-Piles).
+
+![image](https://user-images.githubusercontent.com/4029511/196572942-8d6f88fc-c13f-4628-9f21-702c2ce9fbc2.png)
+_[Sand Piles](Blocks#Sand-Piles) forming below Sandstone which has Water above it_
 
 
 ***
