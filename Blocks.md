@@ -56,17 +56,18 @@ Mulch can be soaked by hand via a Water Bucket, by the rain, by being directly n
 
 ![image](https://user-images.githubusercontent.com/81661263/170796861-c931e6f6-106c-46f1-b876-1837dce8120b.png)
 
-![image](https://user-images.githubusercontent.com/81661263/170796935-2ef8328c-3d3e-4e94-bdc9-d02f16aa9c23.png)
-_Recipe_
+![image](https://user-images.githubusercontent.com/4029511/196573454-fdbfe57a-c6f7-4b01-9d9f-e5bbbce212c7.png)<br>
+_Crafting Recipe, using Dirt, 2x [Bark](Items#Bark), Bone Meal, [Ash](Blocks#Ash), and a [Moss Clump](Items#Moss-Clumps)_
 
 
 ### Nulch
 
-Nulch is the nether version of Mulch. It grows Nether Wart and can be filled with lava, at which point it will hurt to walk on and emit light.
+Nulch is the nether version of Mulch. It grows Nether Wart and can be filled with Lava, at which point it will hurt to walk on and emit light.
 
 ![image](https://user-images.githubusercontent.com/81661263/170797271-baee010a-6c4c-49d8-9784-55b55e8a1966.png)
 
-![image](https://user-images.githubusercontent.com/81661263/170797340-eb10b0ce-376f-4d87-9d97-6c5619466d82.png)
+![image](https://user-images.githubusercontent.com/4029511/196573747-e9fa5848-dcdf-4562-9061-ccec1d6c27fe.png)<br>
+_Crafting Recipe, using Netherrack, 2x [Warped or Crimson Bark](Items#Bark), Magma Cream, [Ash](Blocks#Ash), and Nether Wart_
 
 
 ***
@@ -188,7 +189,8 @@ _The remains of a burned Woodland Mansion with many plain and smoldering Charred
 
 ### Ash
 
-When any block burns, [it has a chance to turn into an ash layer](Natural-Growth-Features#Ash). Ash can be stacked like snow and falling piles of ash will break and drop as items when landing on a partial block (like a lower half slab or a torch). Ash is also dropped as an item by Blazes.
+When any block burns, [it has a chance to turn into an ash layer](Natural-Growth-Features#Ash). Ash can be stacked like snow and falling piles of ash will break and drop as items when landing on a partial block (like a lower half slab or a torch). Ash is also dropped as an item by Blazes and used in the crafting recipes for Mulch and Nulch.
+
 
 
 ## Soot
@@ -200,9 +202,12 @@ Soot [forms in thin layers on vertical surfaces above campfires](Natural-Growth-
 
 ## Sand Piles
 
-Sand and Red Sand Piles can be crafted from Sand and Red Sand blocks in a row of three. Sand Piles will break and drop as items when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like Snow.
+Sand Piles will break and drop as [Sand items](Items#Sand-and-Red-Sand) when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like Snow.
 
-Over time a Sandstone (or Red Sandstone) block in the rain with air below it will drop Sand Piles (not currently working in version 3.0.2)
+Over time a Sandstone (or Red Sandstone) block with Water above it and space below it will drop Sand Piles.
+
+![image](https://user-images.githubusercontent.com/4029511/196571762-1f0b53d4-981e-49b4-83a5-ecbe5ef41de2.png)
+_Sand Piles accumulating underneath Sandstone that has Water above it and space below_
 
 ![2022-10-15_22 08 21](https://user-images.githubusercontent.com/4029511/196014554-d54a0b88-3cb7-4624-8ca1-3aaa612a5b3b.png)
 _Sand Piles appearing in a Desert biome_
