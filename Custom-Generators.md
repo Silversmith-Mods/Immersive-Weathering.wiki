@@ -90,7 +90,7 @@ _A Lava Source Block flowing into an adjacent block, showing two converted Clay 
 Lava source blocks or flowing Lava contacting Sand
 
 ![image](https://user-images.githubusercontent.com/4029511/196093249-a965cb4c-37d9-49b4-a2c8-4beb96d2e634.png)<br>
-_A Lava Source Block flowing into an adjacent block, showing two converted Sand blocks which have become [Vitrified Sand](Blocks#Vitrified-Sand)_
+_A Lava Source Block flowing into an adjacent block, showing two converted Sand blocks which have become [Vitrified Sand](Blocks#Vitrified-Sand-&-Fulgurite)_
 
 
 ### Block Cracking
