@@ -159,7 +159,7 @@ _An untended garden after quite a while_
 
 ## Leaf Piles
 
-[Leaf Piles](Blocks#Leaf-Piles) will slowly form under Leaves blocks and drop from decaying Leaves blocks at [configurable rates](Customization). Humus will also slowly form underneath tall deciduous (Oak, Birch, Jungle, and Dark Oak) Leaf Piles and Podzol will slowly form underneath tall coniferous (Spruce) Leaf Piles.
+[Leaf Piles](Blocks#Leaf-Piles) will slowly form under Leaves blocks and drop from decaying Leaves blocks. Humus will also slowly form underneath tall deciduous (Oak, Birch, Jungle, and Dark Oak) Leaf Piles and Podzol will slowly form underneath tall coniferous (Spruce) Leaf Piles. The drop rates are [configurable using Datapacks](Customization).
 
 
 ## Mud Drying
@@ -199,12 +199,34 @@ In cold biomes, you may see [Frost](Blocks#Frost) building up at night on Glass 
 
 ***
 
+### Sand Mechanics
+
+## Sandstorms
+
+_New to IW 1.1.5+ for 1.19.2!_
+If you are in a Desert biome and the world has Rain, the local weather will be a Sandstorm. When Stone Bricks, Cobblestone, or Stone have an unobstructed view of the sky, they can randomly be made [sandy](Blocks#Sandy-Blocks). If the mod attempts to make an already sandy block sandy, it will instead increase it to its high sandy state. It will also set its SAND_AGE state to a random number between 1 and 10.
+
+![image](https://cdn.discordapp.com/attachments/866360475239710720/1039021284811603988/unknown.png)
+
+
+## Sand Seeping
+
+_New to IW 1.1.5+ for 1.19.2!_
+If a [very sandy Stone Bricks, Cobblestone, or Stone block](Blocks#Sandy-Blocks) has air below it, it will randomly drop [Sand Piles](Blocks#Sand-Piles) out of itself, each one decrementing its sand age by one until it hits zero, at which point it no longer drops sand. Additionally, if any sandy block has a block below it that can be sandy, it has a 3/5 chance (per block position in the world) to transfer its sandy state downward to the block below it.
+
+When a [Sand Pile](Blocks#Sand-Piles) more than one layer deep is on top of a block that can become sandy (Stone Bricks, Cobblestone, and Stone blocks)  it will randomly subtract one layer from itself, convert the block below it to its sandy form (single or double sandy with equal likelihood) with a random "sand age" between 0 and 4. From that point, normal sand layer falling kicks in, and for each sand age, it can drop a sand layer and reduce its sand age by 1 until it gets to 0 at which point it remains stable.
+
+
 ## Piling Sand
+
+If a very [sandy Stone Bricks, Cobblestone, or Stone block](Blocks#Sandy-Blocks) has air below, it will randomly drop [Sand Piles](Blocks#Sand-Piles) out of itself, each one decrementing its sand age by one until it hits zero, at which point it no longer drops sand.
 
 Over time a Sandstone (or Red Sandstone) block with Water above and space below it will drop [Sand Piles](Blocks#Sand-Piles).
 
 ![image](https://user-images.githubusercontent.com/4029511/196572942-8d6f88fc-c13f-4628-9f21-702c2ce9fbc2.png)
 _[Sand Piles](Blocks#Sand-Piles) forming below Sandstone which has Water above it_
+
+![image](https://cdn.discordapp.com/attachments/866360475239710720/1038672135620673556/unknown.png)
 
 
 ***
