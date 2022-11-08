@@ -25,11 +25,11 @@ Stone and brick blocks, slabs, and walls now have mossy variations, [which can s
 
 ## Leaf Piles
 
-Leaf piles [form over time](Natural-Growth-Features#Leaf-Piles) and fall when Leaves blocks decay. Rates for both are [configurable](Customization). Leaf Piles can also be crafted using three of their respective Leaves blocks in a row and Azalea Flower Piles from [Azalea Flowers](Items#Azalea-Flowers) by crafting three in a row.
+Leaf Piles [form over time](Natural-Growth-Features#Leaf-Piles) and fall when Leaves blocks decay. Rates for both are [configurable](Customization). Leaf Piles can also be crafted using three of their respective Leaves blocks in a row and Azalea Flower Piles from [Azalea Flowers](Items#Azalea-Flowers) by crafting three in a row.
 
-Leaf piles on the ground create a Slowing effect for players but can be broken instantly by hand, which will occasionally drop Sticks or, in the case of Flowering Azalea Leaf Piles, [Azalea Flowers](Items#Azalea-Flowers). Leaf Piles can also be collected in survival mode by using Shears or Silk Touch.
+Leaf Piles on the ground create a Slowing effect for players but can be broken instantly by hand, which will occasionally drop Sticks or, in the case of Flowering Azalea Leaf Piles, [Azalea Flowers](Items#Azalea-Flowers). Leaf Piles can also be collected in survival mode by using Shears or Silk Touch.
 
-Leaf piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken, and stack onto Leaf Piles of the same type.
+Leaf Piles are transparent - much like Leaves blocks - until stacked up to 5 high, then become visually opaque. Visually opaque Leaf Pile blocks do not become solid blocks for Redstone purposes, even when stacked to a full block. When a Leaf Pile is stacked 8 high (taking up a full block) using Shears on it will allow you to collect a regular Leaves block instead. Leaf Piles will fall when the block underneath them is broken, and stack onto Leaf Piles of the same type.
 
 Podzol will slowly form underneath tall piles of spruce leaves and [Humus](Blocks#Humus) under tall piles of deciduous leaves.
 
@@ -84,7 +84,7 @@ _Weeds in the wild_
 
 ## Rooted Grass Block
 
-Rooted Grass Blocks have a chance to form beneath Saplings within their appropriate biomes (for example Jungle Saplings in Jungle biomes and Spruce Saplings in Taiga biomes).
+Rooted Grass Blocks have a chance to form beneath Saplings within their appropriate biomes (for example Jungle Saplings in Jungle biomes and Spruce Saplings in Taiga biomes). In IW 1.1.5+ for 1.19.2 you can also use a hoe to convert a Rooted Grass Block into a vanilla Grass Block.
 
 
 ***
@@ -200,9 +200,26 @@ Soot [forms in thin layers on vertical surfaces above campfires](Natural-Growth-
 
 ***
 
+## Sandy Blocks
+
+_New to IW 1.1.5+ for 1.19.2!_
+Stone Bricks, Cobblestone, and Stone blocks now have two sandy variants, which can be created by [Sandstorms](Natural-Growth-Features#Sandstorms). Using a shovel on a sandy block will drop a [Sand Pile item](Items#Sand-and-Red-Sand); breaking the block will drop a [Sand Pile item](Items#Sand-and-Red-Sand) as well as the vanilla (non-sandy) block.
+
+If a very sandy Stone Bricks, Cobblestone, or Stone block has air below it, it will randomly drop [Sand Piles](Blocks#Sand-Piles) out of itself, each one decrementing its sand age by one until it hits zero, at which point it no longer drops sand. Additionally, if any sandy block has a block below it that can be sandy, it has a 3/5 chance (per block position in the world) to transfer its sandy state downward to the block below it. 
+
+When a [Sand Pile](Blocks#Sand-Piles) more than one layer deep is on top of a block that can become sandy (Stone Bricks, Cobblestone, and Stone blocks)  it will randomly subtract one layer from itself, convert the block below it to its sandy form (single or double sandy with equal likelihood) with a random "sand age" between 0 and 4. From that point, normal sand layer falling kicks in, and for each sand age, it can drop a sand layer and reduce its sand age by 1 until it gets to 0 at which point it remains stable.
+
+
+![image](https://cdn.discordapp.com/attachments/866360475239710720/1039027096112087170/unknown.png)
+
+![image](https://cdn.discordapp.com/attachments/866360475239710720/1039025989897957436/unknown.png)
+
+
 ## Sand Piles
 
 Sand Piles will break and drop as [Sand items](Items#Sand-and-Red-Sand) when falling onto partial blocks (like piles of other materials, torches, and lower half slabs) and can be layered like Snow.
+
+If a very [sandy Stone Bricks, Cobblestone, or Stone block](Blocks#Sandy-Blocks) has air below, it will [drop Sand Piles out of itself](Natural-Growth-Features#Sand-Seeping).
 
 Over time a Sandstone (or Red Sandstone) block with Water above it and space below it will drop Sand Piles.
 
