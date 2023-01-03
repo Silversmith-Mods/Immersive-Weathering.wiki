@@ -1,6 +1,8 @@
 ### 
 The mod is highly configurable and includes many ways to customize it. This page will tell you how!
 
+_If something here isn't working, please come ask about it in the [Discord server](https://discord.com/invite/MTUHt3r)_
+
 # Configs
 Many aspects of the mod can be toggled or disabled; this is mostly handled by config files. All configs are commented with descriptions that explain what they do, so check those out by finding yours to see what options are available for the version you have.
 
@@ -107,7 +109,7 @@ Because worldgen files are part of vanilla Minecraft, we won't go into detail he
 ### Configured Feature
 * Located in `data/immersive_weathering/worldgen/configured_feature`
 * Contains information on how the actual feature looks
-* To disable the generation of a specific feature in the mod in every biome:
+* To disable the generation of a specific feature in the mod in every biome (no longer working as of the latest MC and IW versions, sorry!):
 ```
 {
   "feature": "immersive_weathering:FEATURE_NAME",
