@@ -46,7 +46,7 @@ Notes:
 
 
 ## Fluid Generators
-* Located in `data/fluid_generators`
+* Located in `data/immersive_weathering/fluid_generators`
 * These `.json` files are used to define custom fluid behaviors.
 * You can use files here to:
   * Create new cobblestone-generator-like behaviors for any arbitrary fluid or condition, similar to the included [Fluid Generators](Custom-Generators)
@@ -95,7 +95,7 @@ Here is an example of how you could structure a fluid generator file to make a v
 
 
 ## Block Growths
-* Located in `data/block_growths`
+* Located in `data/immersive_weathering/block_growths`
 * These jsons are used to define custom tick behaviors that blocks can run. These can for example happen from random tick, rain tick, lightning strike...
 * In a nutshell block growths are certain behavior which mainly happen at random and which cause other block to get placed/replaced from an original source block which has run this behavior
 
