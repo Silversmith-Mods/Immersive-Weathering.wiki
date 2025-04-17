@@ -49,7 +49,11 @@ _Mangrove Leaf Piles forming under Mangrove Leaves in a Mangrove Swamp biome_
 ## Mulch & Nulch
 
 ### Mulch
+1.20.1+ :
+Mulch is a decorative landscaping block with a visual hitbox just slightly taller than a normal block, it has no uses outside of decor.
 
+
+1.19 ONLY :
 Mulch is a fertile block on which you can plant crops (including many modded crops and Sugar Cane when soaked) without the need to till it. Crops planted on mulch will never grow [weeds](Features#Weeds). 
 
 Mulch can be soaked by hand via a Water Bucket, by the rain, by being directly next to Water, or by being placed in a humid biome like Jungles or Swamps. Mulch will not remain soaked if you break it. When soaked, Mulch will increase the growth speed of any crops placed on it, except Beetroots.
@@ -61,7 +65,10 @@ _Crafting Recipe, using Dirt, 2x [Bark](Items#Bark), Bone Meal, [Ash](Blocks#Ash
 
 
 ### Nulch
+1.20.1+ :
+Nulch is a decorative landscaping block with a visual hitbox just slightly taller than a normal block, it has no uses outside of decor.
 
+1.19 ONLY :
 Nulch is the nether version of Mulch. It grows Nether Wart and can be filled with Lava, at which point it will hurt to walk on and emit light.
 
 ![image](https://user-images.githubusercontent.com/81661263/170797271-baee010a-6c4c-49d8-9784-55b55e8a1966.png)
